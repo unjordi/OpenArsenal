@@ -1,0 +1,13 @@
+<Solution>
+  <Project Path="godot/OpenArsenal.Godot.csproj">
+    <BuildType Project="Debug" />
+  </Project>
+  <Project Path="logica-pruebas/OpenArsenal.Logica.Tests.csproj" />
+  <Project Path="importador-pruebas/OpenArsenal.Importador.Tests.csproj" />
+  <Project Path="importador/OpenArsenal.Importador.csproj" />
+  <Project Path="logica/OpenArsenal.Logica.csproj" />
+  <Project Path="motor-pruebas/OpenArsenal.Motor.Tests.csproj" />
+  <Project Path="motor/OpenArsenal.Motor.csproj" />
+  <Project Path="presentacion-pruebas/OpenArsenal.Presentacion.Tests.csproj" />
+  <Project Path="presentacion/OpenArsenal.Presentacion.csproj" />
+</Solution>

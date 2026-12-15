@@ -1,0 +1,23 @@
+name: pruebas
+on:
+  push:
+    branches: [develop, main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  pruebas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+      - name: pruebas de cada proyecto
+        run: for p in logica-pruebas motor-pruebas presentacion-pruebas importador-pruebas; do dotnet test $p; done
+      - name: el juego compila
+        run: dotnet build godot/OpenArsenal.Godot.csproj
+      - name: nada del juego original
+        run: |
+          if git ls-files | grep -iE '\.(adf|far|apf|gam|agf|asf|acf|rgb|pak|sbk|pcx|mmp|nam|eng|exe)$'; then echo "[originales] archivos del juego original"; exit 1; fi

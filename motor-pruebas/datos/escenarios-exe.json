@@ -1,0 +1,709 @@
+[
+{
+"archivo": "mapas/000022_3931.agf",
+"semilla": 1033503723,
+"escenario": {
+"sha1": "879f5018d1063261007aef2af805e0c88d2bbf03",
+"largo": 328725
+},
+"partida": {
+"sha1": "34711c8dd57242e37dbc39917be8f2f31d489c3b",
+"largo": 328725
+}
+},
+{
+"archivo": "mapas/000023_3096.agf",
+"semilla": 1417400944,
+"escenario": {
+"sha1": "afbd104e51fe574788793501fdc16fcf628d0516",
+"largo": 311226
+},
+"partida": {
+"sha1": "d9d6635fb225721af02e214b96c391143c555fe9",
+"largo": 311226
+}
+},
+{
+"archivo": "mapas/000024_4419.agf",
+"semilla": 640610751,
+"escenario": {
+"sha1": "a40e242d93ffb3d5aedaebb11175588b15d3c01b",
+"largo": 329732
+},
+"partida": {
+"sha1": "906664ba781d37e6b1ca910c99f2a624cc7bd4e6",
+"largo": 329732
+}
+},
+{
+"archivo": "mapas/000027_1274.agf",
+"semilla": 1222661710,
+"escenario": {
+"sha1": "4487c1e49a43288f61775de897f5e8895139bb00",
+"largo": 335836
+},
+"partida": {
+"sha1": "1489d4a31a75fafb5b64117b07b7dae674e6cc4f",
+"largo": 335836
+}
+},
+{
+"archivo": "mapas/000033_3931.agf",
+"semilla": 332838677,
+"escenario": {
+"sha1": "18de89e045d8de3ac572e873a40b292430924fcc",
+"largo": 398461
+},
+"partida": {
+"sha1": "6f95e8313575716befb0fbebdb6d1435de479ae5",
+"largo": 398461
+}
+},
+{
+"archivo": "mapas/000043_1557.agf",
+"semilla": 1718737186,
+"escenario": {
+"sha1": "ef2fa56e40ebe46fb29294d2ce8a4f7fcea7f5b2",
+"largo": 426740
+},
+"partida": {
+"sha1": "ac2ccd2c6ca6971c0a719fa9afb325a7dbce52ab",
+"largo": 426740
+}
+},
+{
+"archivo": "mapas/000047_6325.agf",
+"semilla": 1632249507,
+"escenario": {
+"sha1": "8bb1324e3da44456a8f9e826d64be3204bedf9e3",
+"largo": 348250
+},
+"partida": {
+"sha1": "6b7f9d8ccfe185d582d06d3094e6c023fef622a5",
+"largo": 348250
+}
+},
+{
+"archivo": "mapas/000053_3931.agf",
+"semilla": 2070117718,
+"escenario": {
+"sha1": "1c363984413b89483eedf76b4aa3ea6568a1163a",
+"largo": 464958
+},
+"partida": {
+"sha1": "d3cc7ed731bfeac6bf238dfccdfe46892f1746f3",
+"largo": 464958
+}
+},
+{
+"archivo": "mapas/000064_1911.agf",
+"semilla": 263235160,
+"escenario": {
+"sha1": "a12094b046353791c2a197ffcf4ec4c979a96ccd",
+"largo": 169264
+},
+"partida": {
+"sha1": "50086e62844b1bb9203b712f99f16b7a4015f0e8",
+"largo": 169264
+}
+},
+{
+"archivo": "mapas/000065_3931.agf",
+"semilla": 1872718608,
+"escenario": {
+"sha1": "9ff6d67c7ef000079f6663b3d9abbbb2fd27c7b1",
+"largo": 237122
+},
+"partida": {
+"sha1": "29e96d63ac28b6390f57932c47d34279ccce94f1",
+"largo": 237122
+}
+},
+{
+"archivo": "mapas/000070_1911.agf",
+"semilla": 1205197282,
+"escenario": {
+"sha1": "f495ce3aaa49ce1946ed2912e8af555388114a00",
+"largo": 164872
+},
+"partida": {
+"sha1": "4be45683de9740cb7840a31664669806117ac484",
+"largo": 164872
+}
+},
+{
+"archivo": "mapas/000081_3931.agf",
+"semilla": 872603756,
+"escenario": {
+"sha1": "15084fd1ddce1794de45b67766b3910dac2ceb3f",
+"largo": 444291
+},
+"partida": {
+"sha1": "9c5ae21700edc3b21f6d52722e948aed618a820b",
+"largo": 444291
+}
+},
+{
+"archivo": "mapas/000108_1911.agf",
+"semilla": 1721549050,
+"escenario": {
+"sha1": "ea286e40558233b2770775f41251bf6acfb19cc6",
+"largo": 218529
+},
+"partida": {
+"sha1": "80a53cd69e8af9331b8ef0cbf208dd24f682dc63",
+"largo": 218529
+}
+},
+{
+"archivo": "mapas/000133_1307.agf",
+"semilla": 1743922247,
+"escenario": {
+"sha1": "8722a9da3a3cd2a54ef0d504039baea8ae5540bf",
+"largo": 350124
+},
+"partida": {
+"sha1": "538cdd0369e438fc1a17918cf62ee2a10d9b3026",
+"largo": 350124
+}
+},
+{
+"archivo": "mapas/000162_1282.agf",
+"semilla": 2074338706,
+"escenario": {
+"sha1": "64e5ef7ac762a14c42d4e0b238f837fff70d55f5",
+"largo": 83582
+},
+"partida": {
+"sha1": "95d0e456d9a6320ad7924c92dbca4414c138473d",
+"largo": 83582
+}
+},
+{
+"archivo": "mapas/000164_13028.agf",
+"semilla": 1318623597,
+"escenario": {
+"sha1": "fa58076ffb9c9277150b01568451f42d6024176b",
+"largo": 401273
+},
+"partida": {
+"sha1": "2975eaab4fdc32a11e70eb9880eeebf75c6aadb9",
+"largo": 401273
+}
+},
+{
+"archivo": "mapas/000165_1282.agf",
+"semilla": 427818731,
+"escenario": {
+"sha1": "bed69ba37731df77d989dbbe088d7602e5b72ca5",
+"largo": 123231
+},
+"partida": {
+"sha1": "ccbbbb426148df26622dad0ccdafd909503df72a",
+"largo": 123231
+}
+},
+{
+"archivo": "mapas/000168_1282.agf",
+"semilla": 1820423515,
+"escenario": {
+"sha1": "464c6d8faf4e0249c11ca86d81997effe150db50",
+"largo": 145747
+},
+"partida": {
+"sha1": "b8e8920c11d900faadc35858d9a309eceaa4caf0",
+"largo": 145747
+}
+},
+{
+"archivo": "mapas/000171_7269.agf",
+"semilla": 1521473719,
+"escenario": {
+"sha1": "3e29196077332caf4965603fa6d173aead68b1bf",
+"largo": 151591
+},
+"partida": {
+"sha1": "5d9bca4444a4c5c06c14d0f474e778ecb3f4ed2d",
+"largo": 151591
+}
+},
+{
+"archivo": "mapas/000173_1282.agf",
+"semilla": 1441747308,
+"escenario": {
+"sha1": "43a13ebef230ce6e2674959b4dca8da91b24a976",
+"largo": 143354
+},
+"partida": {
+"sha1": "edad1cfa1c73e9b012186007712ad27439ee7eda",
+"largo": 143354
+}
+},
+{
+"archivo": "mapas/000176_7269.agf",
+"semilla": 947110862,
+"escenario": {
+"sha1": "e65e507794dd351efbf6f69567abb71b96a983f9",
+"largo": 484447
+},
+"partida": {
+"sha1": "aff51d049105b169985329cc0fb5744022bf3b45",
+"largo": 484447
+}
+},
+{
+"archivo": "mapas/000177_1282.agf",
+"semilla": 1543827734,
+"escenario": {
+"sha1": "64fef65d8e74683306cde4ee6a6fb725e858331e",
+"largo": 218260
+},
+"partida": {
+"sha1": "c5b9760f6aca855a7230d236274fe8f26cf5a6fb",
+"largo": 218260
+}
+},
+{
+"archivo": "mapas/000184_1282.agf",
+"semilla": 617332435,
+"escenario": {
+"sha1": "10cd9d3a219c1515fd5e45c83a1c78dd0df70548",
+"largo": 249332
+},
+"partida": {
+"sha1": "953c6d27eb456a8b585f0361c8000144c6dbb47b",
+"largo": 249332
+}
+},
+{
+"archivo": "mapas/000186_6576.agf",
+"semilla": 1804225900,
+"escenario": {
+"sha1": "946110dbec9301bdea7d847b7cbdca84935182ad",
+"largo": 337701
+},
+"partida": {
+"sha1": "1dcfb3fc0d405dc2504761db09c0b5504d444da1",
+"largo": 337701
+}
+},
+{
+"archivo": "mapas/000190_1282.agf",
+"semilla": 1823392105,
+"escenario": {
+"sha1": "3d35fa34f0f6c7604d023cf48cd8c29ec0f9a069",
+"largo": 90837
+},
+"partida": {
+"sha1": "514029a7926c11fe9f78f3d0af3e9790cbc87e6f",
+"largo": 90837
+}
+},
+{
+"archivo": "mapas/000218_7279.agf",
+"semilla": 1926051947,
+"escenario": {
+"sha1": "f6e7fe0f9935c21bceb07b2332febac130e902fd",
+"largo": 256118
+},
+"partida": {
+"sha1": "570179703203f8fc9a59189298370b98b28e9562",
+"largo": 256118
+}
+},
+{
+"archivo": "mapas/000249_1282.agf",
+"semilla": 749827412,
+"escenario": {
+"sha1": "c215b3a3d0e311df40ef079e4d008f33e1af31f7",
+"largo": 304754
+},
+"partida": {
+"sha1": "0221834ab03b3ef5ba23ef272f6f09f208e8e878",
+"largo": 304754
+}
+},
+{
+"archivo": "mapas/000251_1282.agf",
+"semilla": 2129193568,
+"escenario": {
+"sha1": "c491751ceb4b7bf25388773621a23d4c1aa97394",
+"largo": 270794
+},
+"partida": {
+"sha1": "1712a5185e469620c204717b1d05e72c20e9421c",
+"largo": 270794
+}
+},
+{
+"archivo": "mapas/000261_1281.agf",
+"semilla": 548075185,
+"escenario": {
+"sha1": "eeba1e07c926c553dfb9cd88b565c30096a48e32",
+"largo": 434935
+},
+"partida": {
+"sha1": "73c20994c259708b222d50003627a851f2d3d014",
+"largo": 434935
+}
+},
+{
+"archivo": "mapas/000267_2655.agf",
+"semilla": 510267416,
+"escenario": {
+"sha1": "f187ded1b24d6512e5b01d3319132ea6d8bce978",
+"largo": 208331
+},
+"partida": {
+"sha1": "b965a63f6999debb6cf52aa8e9e5cd360a415551",
+"largo": 208331
+}
+},
+{
+"archivo": "mapas/000268_2655.agf",
+"semilla": 1868647317,
+"escenario": {
+"sha1": "d16284bdab83628d39ebc0771a5550677d642b8c",
+"largo": 383587
+},
+"partida": {
+"sha1": "5f6ea616da90f1908fdefe0f055d95ccd0b70ac1",
+"largo": 383587
+}
+},
+{
+"archivo": "mapas/a b c.agf",
+"semilla": 384169583,
+"escenario": {
+"sha1": "572f882c2507668dd0c49601edfac94f32a7f426",
+"largo": 113017
+},
+"partida": {
+"sha1": "9db6cb9b34648df1f10b96c712db1067215dba57",
+"largo": 113017
+}
+},
+{
+"archivo": "mapas/abitibi triangle.agf",
+"semilla": 140830112,
+"escenario": {
+"sha1": "109b65eafb65d1d485ba1afef13bcfbc53c31334",
+"largo": 169759
+},
+"partida": {
+"sha1": "4a9eb4b52c9836b80be52b22a518033e7697d460",
+"largo": 169759
+}
+},
+{
+"archivo": "mapas/anticosti secret.agf",
+"semilla": 1311289075,
+"escenario": {
+"sha1": "9e583bc6f537bb3b43965ce12ec59be8075d18d2",
+"largo": 175462
+},
+"partida": {
+"sha1": "76eebc22c3593ae4b5bfa06df8685ef777f516cf",
+"largo": 175462
+}
+},
+{
+"archivo": "mapas/cool but tough.agf",
+"semilla": 1344792493,
+"escenario": {
+"sha1": "3128bb2ed6ddfdf0ec31fb839572cef10882e3a2",
+"largo": 120426
+},
+"partida": {
+"sha1": "2e4f32c20fc82f8fb338f1a3b2c3096deee7b20c",
+"largo": 120426
+}
+},
+{
+"archivo": "mapas/fair game.agf",
+"semilla": 1552111232,
+"escenario": {
+"sha1": "bbefe0fb9cf9dcb49d0162598bf028174aaa499e",
+"largo": 172244
+},
+"partida": {
+"sha1": "4ff8c1d5dfb9f2af80c33fda8d176d3888e8b53d",
+"largo": 172244
+}
+},
+{
+"archivo": "mapas/frozen isthmus.agf",
+"semilla": 474583255,
+"escenario": {
+"sha1": "0133b5d317466480d203043c92d53e14acee7927",
+"largo": 181573
+},
+"partida": {
+"sha1": "ef546124ca23279ca4469df26e3f51527f730200",
+"largo": 181573
+}
+},
+{
+"archivo": "mapas/hell in a basket.agf",
+"semilla": 1903781003,
+"escenario": {
+"sha1": "cda68a97572021e66871ee7c602d1835fa4f2ae4",
+"largo": 241253
+},
+"partida": {
+"sha1": "5fb9760676ad18fd1f93e86fe831a0e4cd630a9f",
+"largo": 241253
+}
+},
+{
+"archivo": "mapas/irish poker.agf",
+"semilla": 989975824,
+"escenario": {
+"sha1": "0a397f54c4c7118dcf4971da2846b06780b55b09",
+"largo": 117253
+},
+"partida": {
+"sha1": "2164c9b171cc0aa38a64a06db442d221e7bbe60f",
+"largo": 117253
+}
+},
+{
+"archivo": "mapas/iron curtain.agf",
+"semilla": 478334940,
+"escenario": {
+"sha1": "2c3253e762240d5c0eafb3fb70a19033f7d8bf13",
+"largo": 169600
+},
+"partida": {
+"sha1": "3e185e232c4f2678fa2f74176c8db4b12e7fdcac",
+"largo": 169600
+}
+},
+{
+"archivo": "mapas/jungle fever.agf",
+"semilla": 128375012,
+"escenario": {
+"sha1": "5d1af01940150782ba315f26ee4fd1a91ee85a98",
+"largo": 198590
+},
+"partida": {
+"sha1": "5dde978936a59565da6697159f7590fa4b16522f",
+"largo": 198590
+}
+},
+{
+"archivo": "mapas/katzar fried turkey.agf",
+"semilla": 2064773902,
+"escenario": {
+"sha1": "309cda5d2a29e82eadbce26dfb69de1d7b379a8c",
+"largo": 173510
+},
+"partida": {
+"sha1": "59e41c54bc2e0873d693073f7cd1d655abca692b",
+"largo": 173510
+}
+},
+{
+"archivo": "mapas/mad neighbours.agf",
+"semilla": 36707100,
+"escenario": {
+"sha1": "a644def300116df462de8a6f29711d67433ee2d8",
+"largo": 185023
+},
+"partida": {
+"sha1": "6068ee5ce1e3c266eee5dcfca0ba45de8d583d40",
+"largo": 185023
+}
+},
+{
+"archivo": "mapas/manhatan project.agf",
+"semilla": 893687934,
+"escenario": {
+"sha1": "559a5a5013397689dae0549ded8676c3674bb64b",
+"largo": 115386
+},
+"partida": {
+"sha1": "54846254277ae1133d78b24301e53051970a8a15",
+"largo": 115386
+}
+},
+{
+"archivo": "mapas/market garden.agf",
+"semilla": 1890580856,
+"escenario": {
+"sha1": "10e5d027a6f3b53cac861c64c0c310a98e32fa17",
+"largo": 126511
+},
+"partida": {
+"sha1": "e93ede06c86d898977dd920a3375a2a288d33b1b",
+"largo": 126511
+}
+},
+{
+"archivo": "mapas/overheat.agf",
+"semilla": 1290832746,
+"escenario": {
+"sha1": "209d759e62b7e9580785505ec351b5450782c48d",
+"largo": 122533
+},
+"partida": {
+"sha1": "f3d3235c32d89495aff134b3e21c868eae1db908",
+"largo": 122533
+}
+},
+{
+"archivo": "mapas/oxbridge.agf",
+"semilla": 492760336,
+"escenario": {
+"sha1": "33e13c45d0fe98f4526892cdb1f15eef4569d1f9",
+"largo": 182780
+},
+"partida": {
+"sha1": "25db9de443a2b3b13ada033e3e814b6f5dc16290",
+"largo": 182780
+}
+},
+{
+"archivo": "mapas/raspberry fields.agf",
+"semilla": 46509791,
+"escenario": {
+"sha1": "286b749af73a6191c60845635b5b4ff1b9686c05",
+"largo": 113987
+},
+"partida": {
+"sha1": "022ac4247e52ac1db8690f019ce2bfbe50bacade",
+"largo": 113987
+}
+},
+{
+"archivo": "mapas/save major mayumi.agf",
+"semilla": 669874833,
+"escenario": {
+"sha1": "6486eafd616001656faf0bb60302f5892b91410c",
+"largo": 172244
+},
+"partida": {
+"sha1": "8d04d12e0775ca03398c2f4ed630d611e2e3e4c7",
+"largo": 172244
+}
+},
+{
+"archivo": "mapas/sherazad cup.agf",
+"semilla": 858026019,
+"escenario": {
+"sha1": "26bbbef5b5b43c99845a02cb4faa430a861e81b4",
+"largo": 174979
+},
+"partida": {
+"sha1": "d3e56c635ce7e08bbd4a983b654f255b89f346e4",
+"largo": 174979
+}
+},
+{
+"archivo": "mapas/snow ball party.agf",
+"semilla": 312960117,
+"escenario": {
+"sha1": "dd2a58ba1557b1fade821524ba5671f2bd109e56",
+"largo": 118426
+},
+"partida": {
+"sha1": "21907d6f926c500b4a18da0264ec5ae84bbfa6a9",
+"largo": 118426
+}
+},
+{
+"archivo": "mapas/the 7 colonels.agf",
+"semilla": 139062642,
+"escenario": {
+"sha1": "7e4a537c03339b8ad9da673434061c1294276d18",
+"largo": 262241
+},
+"partida": {
+"sha1": "d274f929dc83e3fc7cb14d21edc60f3ec430640d",
+"largo": 262241
+}
+},
+{
+"archivo": "mapas/tobruk trophy.agf",
+"semilla": 593631859,
+"escenario": {
+"sha1": "e96f6187151a0e749bca353a6c599f2849571456",
+"largo": 174091
+},
+"partida": {
+"sha1": "3881130ebbf5f1eed140ed3495951c45c2081451",
+"largo": 174091
+}
+},
+{
+"archivo": "mapas/total demo.agf",
+"semilla": 1366666960,
+"escenario": {
+"sha1": "d4c5f282307e6db84ac9c6924ee37b9a09d71d40",
+"largo": 78660
+},
+"partida": {
+"sha1": "2f50a8724ca7ef61785b963882a587c6c3116a8f",
+"largo": 78660
+}
+},
+{
+"archivo": "mapas/xxxmas pudding.agf",
+"semilla": 472196128,
+"escenario": {
+"sha1": "3811cc2198383967db81ded70505427c05868aac",
+"largo": 437714
+},
+"partida": {
+"sha1": "f4c872d509f896f215c8289582739b0bd7c1d205",
+"largo": 437714
+}
+},
+{
+"archivo": "mapas/yukul\u00e9l\u00e9 festival.agf",
+"semilla": 1087004113,
+"escenario": {
+"sha1": "c66c2330018a812f5b62bc8cc599f26087af054e",
+"largo": 332665
+},
+"partida": {
+"sha1": "e6ddfa0372ea4fd78593d69068997e9f44d9122a",
+"largo": 332665
+}
+},
+{
+"archivo": "partidas/partida04-unjordi.gam",
+"semilla": 1032039897,
+"escenario": {
+"sha1": "888d3b920b4019b1af6162f4b712e75345bec0bd",
+"largo": 542278
+},
+"partida": {
+"sha1": "068ce947a75eb7f67056430908c45c9f210a61c7",
+"largo": 542278
+}
+},
+{
+"archivo": "mapas/000022_3931.agf",
+"semilla": 1033503723,
+"variante": "defensa",
+"parche": [
+[
+100867,
+65535
+],
+[
+101275,
+65535
+]
+],
+"escenario": {
+"sha1": "494c6f6c677a30f1600eab2101f02052b02d97a0",
+"largo": 328725
+},
+"partida": {
+"sha1": "1d57f8e6e4cc19960de25985ffdd36b2300e563d",
+"largo": 328725
+}
+}
+]

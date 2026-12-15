@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+	<!-- Lógica del juego en C# puro, sin referencias a ningún motor. -->
+	<PropertyGroup>
+		<TargetFramework>net8.0</TargetFramework>
+		<LangVersion>9</LangVersion>
+		<Nullable>disable</Nullable>
+		<RootNamespace>OpenArsenal.Logica</RootNamespace>
+		<GenerateDocumentationFile>false</GenerateDocumentationFile>
+		<CheckEolTargetFramework>false</CheckEolTargetFramework>
+	</PropertyGroup>
+</Project>

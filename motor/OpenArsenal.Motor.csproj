@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+	<!-- El motor del exe en C# puro: objetos y vslots, tick, rejilla toroidal, niebla, rutas, carga y guardado de partidas, red.
+	     Sin referencias a Godot: corre headless (demos, pruebas, diferenciales). -->
+	<PropertyGroup>
+		<TargetFramework>net8.0</TargetFramework>
+		<LangVersion>latest</LangVersion>
+		<Nullable>disable</Nullable>
+		<RootNamespace>OpenArsenal.Motor</RootNamespace>
+	</PropertyGroup>
+	<ItemGroup>
+		<ProjectReference Include="../logica/OpenArsenal.Logica.csproj" />
+	</ItemGroup>
+</Project>

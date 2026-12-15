@@ -1,0 +1,16 @@
+bin/
+obj/
+dist/
+godot/.godot/
+# los datos del juego original nunca van aquí: cada quien importa su copia
+recursos/
+godot/originales/
+*.adf
+*.far
+*.apf
+*.gam
+*.agf
+*.rgb
+*.pak
+*.sbk
+*.pcx

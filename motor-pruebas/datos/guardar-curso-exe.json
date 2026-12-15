@@ -1,0 +1,42 @@
+{
+"archivo": "partidas/partida04-unjordi.gam",
+"perillas": {},
+"filas": [
+{
+"ticks": 0,
+"largo": 542278,
+"sha1": "2949e16ccdf26629e0fbac6c8a116f394a90ef15"
+},
+{
+"ticks": 1,
+"largo": 542188,
+"sha1": "4506b56cf06e2a3fc23051586fa939747fd140c8"
+},
+{
+"ticks": 60,
+"largo": 540003,
+"sha1": "5383cfba34ecf5f896b956c6983373d9b63a9d19"
+},
+{
+"ticks": 300,
+"largo": 538723,
+"sha1": "8dfdac4fcb082f44b0420bc635ae3be97e882233"
+},
+{
+"ticks": 1500,
+"largo": 538482,
+"sha1": "c318cb8dbdc76e316e1005a280899a4742e5d6a9"
+},
+{
+"ticks": 3000,
+"largo": 539864,
+"sha1": "990f62a1038c8af5f1bf0a6d419156a412fe1c0a"
+}
+],
+"carga": {
+"desde": 300,
+"ticks": 120,
+"largo": 541251,
+"sha1": "510ba28ca351172f18798823d9dd12edd8c0bcb0"
+}
+}

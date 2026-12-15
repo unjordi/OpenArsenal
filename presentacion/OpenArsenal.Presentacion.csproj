@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+	<!-- Lo numérico de la presentación del exe (widgets, vista de partida): rectángulos, estados, textos y orden de dibujo, en C# puro.
+	     Sin referencias a Godot: se prueba contra los valores del exe; Godot solo lo dibuja. -->
+	<PropertyGroup>
+		<TargetFramework>net8.0</TargetFramework>
+		<LangVersion>latest</LangVersion>
+		<Nullable>disable</Nullable>
+		<RootNamespace>OpenArsenal.Presentacion</RootNamespace>
+	</PropertyGroup>
+	<ItemGroup>
+		<ProjectReference Include="../motor/OpenArsenal.Motor.csproj" />
+	</ItemGroup>
+</Project>

@@ -1,0 +1,47 @@
+{
+"archivo": "partidas/partida04-unjordi.gam",
+"perillas": {
+"RECUENTO_EXE": "1",
+"DESPACHO_RECUENTO": "1",
+"GRUPOS_RECUENTO": "1",
+"RADAR_RECUENTO": "1"
+},
+"filas": [
+{
+"ticks": 0,
+"largo": 542278,
+"sha1": "2949e16ccdf26629e0fbac6c8a116f394a90ef15"
+},
+{
+"ticks": 1,
+"largo": 542188,
+"sha1": "4506b56cf06e2a3fc23051586fa939747fd140c8"
+},
+{
+"ticks": 60,
+"largo": 540011,
+"sha1": "5501c53de8e78f1f6e8b5f67557c5ae83a982f70"
+},
+{
+"ticks": 300,
+"largo": 539043,
+"sha1": "cf2f6651dfae17f0e0d47d7093526f7f7c57f2fa"
+},
+{
+"ticks": 1500,
+"largo": 539348,
+"sha1": "00f962150b30150ce8d220ccbb749905a1c88519"
+},
+{
+"ticks": 3000,
+"largo": 541196,
+"sha1": "12eca57e09209586d803a3e681df262304014b05"
+}
+],
+"carga": {
+"desde": 300,
+"ticks": 120,
+"largo": 541583,
+"sha1": "c9f3436b0b1c8703573d63bfc81b8d1c8ed06c0c"
+}
+}

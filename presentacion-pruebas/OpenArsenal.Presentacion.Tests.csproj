@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<TargetFramework>net8.0</TargetFramework>
+		<RollForward>Major</RollForward>
+		<IsPackable>false</IsPackable>
+		<Nullable>disable</Nullable>
+	</PropertyGroup>
+	<ItemGroup>
+		<PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.11.1" />
+		<PackageReference Include="xunit" Version="2.9.2" />
+		<PackageReference Include="xunit.runner.visualstudio" Version="2.8.2" />
+	</ItemGroup>
+	<ItemGroup>
+		<None Include="Vista/datos/*.json" CopyToOutputDirectory="PreserveNewest" LinkBase="Vista/datos" />
+		<None Include="Seleccion/datos/*.json" CopyToOutputDirectory="PreserveNewest" LinkBase="Seleccion/datos" />
+		<!-- valores del exe volcados por herramientas/widgets-exe.py -->
+		<None Include="Widgets/datos/*.json" CopyToOutputDirectory="PreserveNewest" />
+		<None Include="Widgets/datos/*.txt" CopyToOutputDirectory="PreserveNewest" />
+		<None Include="Sala/datos/*.json" CopyToOutputDirectory="PreserveNewest" />
+		<None Include="Sonido/datos/*.json" CopyToOutputDirectory="PreserveNewest" />
+	</ItemGroup>
+	<ItemGroup>
+		<ProjectReference Include="../presentacion/OpenArsenal.Presentacion.csproj" />
+	</ItemGroup>
+</Project>

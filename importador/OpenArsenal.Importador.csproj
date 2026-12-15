@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+	<!-- Del arsenal2.adf de la copia original del jugador a los datos que lee el juego (mapas, textos, paletas, sonidos y los atlas de sprites).
+	     Sin referencias a Godot: corre en el primer arranque y en las pruebas. -->
+	<PropertyGroup>
+		<TargetFramework>net8.0</TargetFramework>
+		<LangVersion>latest</LangVersion>
+		<Nullable>disable</Nullable>
+		<RootNamespace>OpenArsenal.Importador</RootNamespace>
+	</PropertyGroup>
+	<ItemGroup>
+		<ProjectReference Include="../motor/OpenArsenal.Motor.csproj" />
+	</ItemGroup>
+</Project>
