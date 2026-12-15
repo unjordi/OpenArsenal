@@ -7,7 +7,7 @@ body:
     attributes:
       label: Versión / Version
       description: "Abajo a la derecha del menú principal · bottom right of the main menu"
-      placeholder: v2.2.1D
+      placeholder: v2.2.2D
     validations: { required: true }
   - type: dropdown
     id: sistema
