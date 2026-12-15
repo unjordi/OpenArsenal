@@ -1,0 +1,137 @@
+# Compila y arma los tres instaladores. En main, si la versión (godot/project.godot) todavía no está publicada, los publica con su parte de CAMBIOS.md.
+# En las ramas release/** hace lo mismo sin publicar: es el ensayo antes del merge.
+name: publicar
+on:
+  push:
+    branches: [main, 'release/**']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: publicar-${{ github.ref }}
+  cancel-in-progress: true
+env:
+  GODOT_V: 4.7.2
+jobs:
+  version:
+    runs-on: ubuntu-latest
+    outputs:
+      v: ${{ steps.v.outputs.v }}
+      nueva: ${{ steps.v.outputs.nueva }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: v
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          v="$(herramientas/version.sh)"; echo "v=$v" >>"$GITHUB_OUTPUT"
+          if gh release view "v$v" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then echo "nueva=no" >>"$GITHUB_OUTPUT"; echo "La $v ya está publicada: no hay nada que armar."
+          else
+            echo "nueva=si" >>"$GITHUB_OUTPUT"
+            grep -q "^## $v" CAMBIOS.md || { echo "falta la sección «## $v» en CAMBIOS.md"; exit 1; }
+          fi
+
+  pruebas:
+    needs: version
+    if: needs.version.outputs.nueva == 'si'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with: { dotnet-version: 8.0.x }
+      - run: for p in logica-pruebas motor-pruebas presentacion-pruebas importador-pruebas; do dotnet test $p; done
+
+  linux-y-windows:
+    needs: version
+    if: needs.version.outputs.nueva == 'si'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with: { dotnet-version: 8.0.x }
+      - name: programas
+        run: |
+          sudo apt-get update -q && sudo apt-get install -yq nsis imagemagick librsvg2-bin
+          command -v magick || { printf '#!/bin/sh\nexec convert "$@"\n' | sudo tee /usr/local/bin/magick >/dev/null; sudo chmod +x /usr/local/bin/magick; }
+      - uses: actions/cache@v4
+        with: { path: '~/godot-descargas', key: 'godot-${{ env.GODOT_V }}-linux' }
+      - name: Godot
+        run: herramientas/godot-para-ci.sh linux
+      - name: exportar y armar
+        run: |
+          for p in linux-x64 windows-x64; do herramientas/exportar-godot.sh --solo $p; done
+          herramientas/instalador-linux.sh; herramientas/instalador-windows.sh
+      - name: instalar, abrir y desinstalar el de Linux
+        run: |
+          bash dist/instaladores/*-linux-x64.sh
+          timeout 20 ~/.local/bin/openarsenal --headless >/tmp/juego.log 2>&1 || true
+          cat /tmp/juego.log; grep -q "sin datos: pide la copia original" /tmp/juego.log
+          bash dist/instaladores/*-linux-x64.sh --desinstalar --purgar; [ ! -e ~/.local/bin/openarsenal ]
+      - uses: actions/upload-artifact@v4
+        with: { name: linux-y-windows, path: dist/instaladores/*, if-no-files-found: error }
+
+  windows-real:
+    needs: linux-y-windows
+    runs-on: windows-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { name: linux-y-windows }
+      - name: instalar, abrir y desinstalar en Windows
+        shell: pwsh
+        run: |
+          $exe = (Get-ChildItem *-windows-x64.exe).FullName
+          $juego = "$env:LOCALAPPDATA\Programs\OpenArsenal"
+          "no es un adf" | Set-Content "$env:TEMP\malo.adf"
+          $p = Start-Process $exe -ArgumentList '/S', "/ADF=$env:TEMP\malo.adf" -Wait -PassThru
+          if ($p.ExitCode -ne 4) { throw "una copia que no sirve salió con $($p.ExitCode), no con 4" }
+          $p = Start-Process $exe -ArgumentList '/S' -Wait -PassThru
+          if ($p.ExitCode -ne 0 -or -not (Test-Path "$juego\OpenArsenal.exe")) { throw "no instaló ($($p.ExitCode))" }
+          $g = Start-Process "$juego\OpenArsenal.exe" -ArgumentList '--headless' -PassThru
+          Start-Sleep 20; Stop-Process -Id $g.Id -Force -ErrorAction SilentlyContinue
+          $log = Get-Content "$env:APPDATA\Godot\app_userdata\OpenArsenal\logs\godot.log" -Raw; $log
+          if ($log -notmatch 'sin datos: pide la copia original') { throw 'el juego no llegó a pedir la copia' }
+          Start-Process "$juego\desinstalar.exe" -ArgumentList '/S', '/PURGAR' -Wait; Start-Sleep 5
+          if (Test-Path "$juego\OpenArsenal.exe") { throw 'no desinstaló' }
+
+  macos:
+    needs: version
+    if: needs.version.outputs.nueva == 'si'
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with: { dotnet-version: 8.0.x }
+      - name: programas
+        run: brew install -q bash imagemagick librsvg
+      - uses: actions/cache@v4
+        with: { path: '~/godot-descargas', key: 'godot-${{ env.GODOT_V }}-macos' }
+      - name: Godot
+        run: herramientas/godot-para-ci.sh macos
+      - name: exportar y armar
+        run: |
+          "$(brew --prefix)/bin/bash" herramientas/exportar-godot.sh --solo macos-arm64
+          "$(brew --prefix)/bin/bash" herramientas/instalador-macos.sh
+          rm -f dist/instaladores/*.zip
+      - name: abrir el .app del .dmg
+        run: |
+          hdiutil attach -quiet -nobrowse -mountpoint /tmp/oa dist/instaladores/*.dmg; cp -R /tmp/oa/OpenArsenal.app /tmp/; hdiutil detach -quiet /tmp/oa
+          codesign --verify --deep /tmp/OpenArsenal.app
+          /tmp/OpenArsenal.app/Contents/MacOS/OpenArsenal --headless >/tmp/juego.log 2>&1 & P=$!; sleep 20; kill $P || true
+          cat /tmp/juego.log; grep -q "sin datos: pide la copia original" /tmp/juego.log
+      - uses: actions/upload-artifact@v4
+        with: { name: macos, path: dist/instaladores/*, if-no-files-found: error }
+
+  publicar:
+    needs: [version, pruebas, linux-y-windows, windows-real, macos]
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions: { contents: write }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: instaladores, merge-multiple: true }
+      - name: publicar la versión
+        env: { GH_TOKEN: '${{ github.token }}', V: '${{ needs.version.outputs.v }}' }
+        run: |
+          [ "$(ls instaladores | wc -l)" = 3 ] || { ls instaladores; echo "deberían ser tres"; exit 1; }
+          awk -v v="## $V" '$0 ~ "^"v {p=1; next} /^## /{p=0} p' CAMBIOS.md >notas.md
+          gh release create "v$V" instaladores/* --target "$GITHUB_SHA" --title "OpenArsenal $V" --notes-file notas.md
