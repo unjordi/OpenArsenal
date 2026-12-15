@@ -6,7 +6,7 @@ OpenArsenal es un motor libre, escrito desde cero en C# y Godot, para jugar **AR
 
 **Necesitas tu propia copia del juego.** OpenArsenal no trae gráficos, sonidos, mapas ni textos de ARSENAL: al instalarlo te pide tu `arsenal2.adf` y los lee de ahí. Reconoce la V2.0D y la V2.0H.
 
-> Proyecto de fans, no oficial, gratuito y sin fines de lucro. No está afiliado a Eric Mathiauth ni a Tactical Soft, ni a ninguna otra marca llamada Arsenal. Los derechos del juego original son de sus dueños: si te gusta, cómpralo.
+> Proyecto de fans, no oficial, gratuito y sin fines de lucro. No está afiliado a Eric Mathiauth ni a Tactical Soft, ni a ninguna otra marca llamada Arsenal. Los derechos del juego original son de sus dueños: si te gusta, cómpralo, y luego usa este repo para poder jugarlo. 😅
 
 ## Jugar
 
