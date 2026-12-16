@@ -8,6 +8,12 @@ Cada entrada: qué hace el programa original («exe»), qué hace OpenArsenal (�
 - **Remake:** las pantallas previas a la partida conservan la geometría del exe (640 × 480) y se escalan hasta caber enteras en la ventana, con la misma escala en los dos ejes (fraccionaria) y centradas; lo que sobra en el eje largo queda negro. El periscopio del menú principal (los cilindros 0x80 y 0x81) va pegado arriba a la izquierda de la ventana. El cursor recorre toda la ventana (sus coordenadas en el exe salen de 0…639 × 0…479 fuera del panel, sin efecto sobre los botones). La ventana no cambia de tamaño entre los menús y la partida.
 - **Por qué:** decisión del proyecto: jugar en ventana o en un monitor grande sin el cursor encerrado en un 4:3; el fondo escalado con franjas negras y el periscopio arriba a la izquierda.
 
+## Aviso de versión nueva en el menú principal
+
+- **Exe:** no tiene.
+- **Remake:** al abrir se pregunta a GitHub cuál es la última versión publicada; si es posterior, el menú en reposo lo dice con el cuadro de pregunta del exe (`OkPanel`) y, con «yes», la baja con su avance, la instala y vuelve a abrir (`AvisoActualizacion`, `Actualizador`). Con «no» no vuelve a preguntar por ella ese día. Nunca durante una partida.
+- **Por qué:** los arreglos llegan sin reinstalar a mano.
+
 ## Custom Game sin red: On-Line Game y Network Game inactivos
 
 - **Exe:** los dos botones abren la sesión de red (FUN_00441c3f → FUN_00450a38, FUN_00441c2a → FUN_0045068c); sin conexiones de DirectPlay vuelve solo al menú principal.

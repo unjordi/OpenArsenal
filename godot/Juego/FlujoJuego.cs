@@ -32,10 +32,12 @@ public sealed class FlujoJuego : IFlujoMenu, IMenuCilindros, IIntro, ISalidaConF
 	OpenArsenal.Presentacion.Vista.Fundido salida;   // la salida con fundido en curso (FUN_00441473)
 
 	readonly OpenArsenal.Godot.Fin.EjecutorFlujoFin ejecutor = new();
+	readonly AvisoActualizacion aviso;
 
 	public FlujoJuego(Juego juego)
 	{
 		j = juego;
+		aviso = new AvisoActualizacion(ui, Salir);
 		pantallas[0x004084ca] = ReiniciarMenu;
 		ejecutor
 			.Paso(26, () => (ui.BuscarId(0x27) as OpenArsenal.Presentacion.Widgets.Button)?.AlPulsar?.Invoke((OpenArsenal.Presentacion.Widgets.Button)ui.BuscarId(0x27)))   // Escape pulsa el botón de salir 0x27 de la página (su +0x44)
@@ -327,6 +329,7 @@ public sealed class FlujoJuego : IFlujoMenu, IMenuCilindros, IIntro, ISalidaConF
 	/// <summary>FUN_0046afa4: cada cuadro de la interfaz, la rocola.</summary>
 	public void CadaCuadro()
 	{
+		aviso.Cuadro(NombrePantalla == "menú principal" && arnesPantalla == null && botones == null && salidas == null && ui.Manejador == pantallas[0x004414b6]);
 		if (lineaArranque != null && (csArranque -= (int)CentesimasDelCuadro()) <= 0)   // el temporizador del paso baja con la lista
 			SiguientePasoArranque();
 		Rocola?.Tick();

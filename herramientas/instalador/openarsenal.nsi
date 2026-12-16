@@ -2,6 +2,7 @@
 ; Extended Power (arsenal2.adf, la carpeta instalada en un .zip) y la importa con el propio juego (OpenArsenal.exe --headless -- --importar).
 ; Lo arma herramientas/instalador-windows.sh con /DVERSION /DORIGEN /DSALIDA.
 ; En silencio: OpenArsenal-….exe /S /ADF=C:\ruta\arsenal2.adf [/D=C:\destino]; sale con 4 si la copia no sirve y con 5 si el juego no arrancó. Sin /ADF instala solo el juego, que pide la copia al abrir.
+; /ACTUALIZAR=PID es como lo abre el propio juego (godot/Instalacion/Actualizador.cs): espera a que ese proceso termine, instala donde ya estaba sin preguntar nada y vuelve a abrir el juego.
 Unicode true
 !include "MUI2.nsh"
 !include "LogicLib.nsh"
@@ -27,12 +28,15 @@ Var Examinar
 Var Barra
 Var Estado
 Var Siguiente
+Var Actualizar   ; el proceso del juego que se cierra; vacío al instalar a mano
 
 !define MUI_ABORTWARNING
+!define MUI_PAGE_CUSTOMFUNCTION_PRE SaltarAlActualizar
 !insertmacro MUI_PAGE_DIRECTORY
 !insertmacro MUI_PAGE_INSTFILES
 Page custom PaginaCopia SalirDeCopia
 !define MUI_FINISHPAGE_RUN "$INSTDIR\OpenArsenal.exe"
+!define MUI_PAGE_CUSTOMFUNCTION_PRE SaltarAlActualizar
 !insertmacro MUI_PAGE_FINISH
 !insertmacro MUI_UNPAGE_CONFIRM
 !insertmacro MUI_UNPAGE_INSTFILES
@@ -50,6 +54,29 @@ Function .onInit
     ${AndIfNot} ${Silent}
       StrCpy $Adf "$EXEDIR\arsenal2.adf"
     ${EndIf}
+  ${EndIf}
+  ClearErrors
+  ${GetOptions} $0 "/ACTUALIZAR=" $Actualizar
+  ${If} ${Errors}
+    StrCpy $Actualizar ""
+  ${Else}
+    System::Call 'kernel32::OpenProcess(i 0x00100000, i 0, i $Actualizar) p .r1'   ; SYNCHRONIZE
+    ${If} $1 <> 0
+      System::Call 'kernel32::WaitForSingleObject(p r1, i 60000)'
+      System::Call 'kernel32::CloseHandle(p r1)'
+    ${EndIf}
+  ${EndIf}
+FunctionEnd
+
+Function SaltarAlActualizar
+  ${If} $Actualizar != ""
+    Abort
+  ${EndIf}
+FunctionEnd
+
+Function .onInstSuccess
+  ${If} $Actualizar != ""
+    Exec '"$INSTDIR\OpenArsenal.exe"'
   ${EndIf}
 FunctionEnd
 
@@ -89,6 +116,9 @@ Function LeerAvance
 FunctionEnd
 
 Section "OpenArsenal"
+  ${If} $Actualizar != ""
+    SetAutoClose true
+  ${EndIf}
   SetOutPath "$INSTDIR"
   RMDir /r "$INSTDIR\data_OpenArsenal.Godot_windows_x86_64"
   File /r "${ORIGEN}\*.*"
@@ -121,6 +151,7 @@ SectionEnd
 
 ; ── la copia original ──
 Function PaginaCopia
+  Call SaltarAlActualizar
   ; al actualizar, los datos ya están: el juego los rehace solo si cambió el importador
   ${If} ${FileExists} "$APPDATA\OpenArsenal\original.txt"
     Abort

@@ -92,8 +92,18 @@ jobs:
             Start-Sleep 1
           }
           $log = Get-Content $ruta -Raw; $log   # el log tiene que estar completo con el juego abierto
-          Stop-Process -Id $g.Id -Force -ErrorAction SilentlyContinue
           if ($log -notmatch 'sin datos: pide la copia original') { throw 'el juego no llegó a pedir la copia' }
+          # la actualización desde el menú: con el juego abierto espera; al cerrarse instala sin preguntar y lo vuelve a abrir
+          "vieja" | Set-Content "$juego\version.txt"
+          $i = Start-Process $exe -ArgumentList "/ACTUALIZAR=$($g.Id)" -PassThru
+          Start-Sleep 5
+          if ((Get-Content "$juego\version.txt") -ne 'vieja') { throw 'instaló con el juego abierto' }
+          Stop-Process -Id $g.Id -Force
+          if (-not $i.WaitForExit(120000)) { throw 'la actualización no terminó' }
+          if ((Get-Content "$juego\version.txt") -eq 'vieja') { throw 'la actualización no cambió el juego' }
+          Start-Sleep 5
+          $n = Get-Process OpenArsenal -ErrorAction SilentlyContinue; if (-not $n) { throw 'la actualización no volvió a abrir el juego' }
+          $n | Stop-Process -Force; Start-Sleep 2
           Start-Process "$juego\desinstalar.exe" -ArgumentList '/S', '/PURGAR' -Wait; Start-Sleep 5
           if (Test-Path "$juego\OpenArsenal.exe") { throw 'no desinstaló' }
 
