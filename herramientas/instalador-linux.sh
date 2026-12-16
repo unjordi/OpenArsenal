@@ -63,8 +63,11 @@ if [ "$DESINSTALAR" = 1 ]; then
   exit 0
 fi
 [ "$(uname -m)" = x86_64 ] || { echo "[OpenArsenal] este instalador es para x86_64" >&2; exit 3; }
-rm -rf "$PREFIJO"; mkdir -p "$PREFIJO" "$BIN" "$APPS" "$ICONOS"
-sed '1,/^__CARGA__$/d' "$0" | tar -xz -C "$PREFIJO" --strip-components=1
+mkdir -p "$BIN" "$APPS" "$ICONOS"
+# se descomprime al lado y se cambia al final: si falla a medias, queda el juego que había
+PREFIJO="${PREFIJO%/}"; rm -rf "$PREFIJO.nuevo"; mkdir -p "$PREFIJO.nuevo"
+sed '1,/^__CARGA__$/d' "$0" | tar -xz -C "$PREFIJO.nuevo" --strip-components=1 || { rm -rf "$PREFIJO.nuevo"; echo "[OpenArsenal] no se pudo descomprimir (¿falta espacio?)" >&2; exit 4; }
+rm -rf "$PREFIJO"; mv "$PREFIJO.nuevo" "$PREFIJO"
 cp "$PREFIJO/openarsenal.svg" "$ICONOS/openarsenal.svg"
 cat > "$BIN/openarsenal" <<L
 #!/usr/bin/env bash

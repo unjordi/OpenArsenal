@@ -19,6 +19,8 @@ namespace OpenArsenal.Godot.Juego;
 /// <c>ir</c> dirección del exe en hex a la que salta, en el cuadro <c>ir_cuadro</c> (200) · <c>ventana</c> «ancho,alto» · <c>captura_menu</c> ruta.png al cuadro <c>cuadros</c> (120) y sale ·
 /// <c>capturas</c> «ruta@cuadro;…» · <c>teclas</c> «cuadro;…» · <c>raton</c> «x,y[,clic];…» en coordenadas del exe, un paso cada 15 cuadros ·
 /// <c>botones</c> nombre de la pantalla cuyos botones se pulsan uno a uno (<see cref="ProbarBotones"/>) · <c>diag_camara</c> registra cada cambio de la cámara de la partida («[cam] …»).</item>
+/// <item>Actualización: <c>actualizar_desde</c> la versión que dice tener (también busca corriendo desde el repo) · <c>actualizar_si</c> acepta sin preguntar · <c>actualizar_llave</c> acceso de
+/// GitHub para un repo privado.</item>
 /// </list>
 /// Los .sh de <c>herramientas/</c> la escriben con <c>herramientas/remake-cfg.sh</c>; el recorrido sin ventana de cada clave está en <c>herramientas/recorridos-sin-ventana.sh</c>.</summary>
 public static class BanderasPruebas

@@ -14,8 +14,8 @@
 set -u
 RAIZ="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 source "$RAIZ/herramientas/remake-cfg.sh"
-INST="$(ls "$RAIZ"/dist/instaladores/OpenArsenal-*-linux-x64.sh 2>/dev/null | tail -1)"
-[ -n "$INST" ] || { echo "[probar-instalador] falta el instalador (herramientas/instalador-linux.sh)" >&2; exit 3; }
+INST="$RAIZ/dist/instaladores/OpenArsenal-$("$RAIZ/herramientas/version.sh")-linux-x64.sh"
+[ -f "$INST" ] || { echo "[probar-instalador] falta el instalador (herramientas/instalador-linux.sh)" >&2; exit 3; }
 COPIA="${1:-${ORIGINAL:-$HOME/.arsenal}}"
 H="$(mktemp -d)"; XPID=""
 limpiar() { [ -n "$XPID" ] && kill "$XPID" 2>/dev/null; rm -rf "$H" /tmp/openarsenal-prueba-malo; }

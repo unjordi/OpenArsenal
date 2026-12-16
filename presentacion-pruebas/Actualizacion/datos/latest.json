@@ -1,0 +1,36 @@
+{
+ "tag_name": "v0.2.2",
+ "html_url": "https://github.com/unjordi/OpenArsenal/releases/tag/v0.2.2",
+ "prerelease": false,
+ "draft": false,
+ "published_at": "2026-12-16T00:24:01Z",
+ "assets": [
+  {
+   "name": "OpenArsenal-0.2.2-linux-x64.sh",
+   "label": "",
+   "url": "https://api.github.com/repos/unjordi/OpenArsenal/releases/assets/887846958",
+   "size": 62995212,
+   "digest": "sha256:9f1c5d61dbeea70bbf65091aa2b62039510db070d0ffa395f6ca9a1cc18fa887",
+   "content_type": "application/x-shellscript",
+   "browser_download_url": "https://github.com/unjordi/OpenArsenal/releases/download/v0.2.2/OpenArsenal-0.2.2-linux-x64.sh"
+  },
+  {
+   "name": "OpenArsenal-0.2.2-macos-arm64.dmg",
+   "label": "",
+   "url": "https://api.github.com/repos/unjordi/OpenArsenal/releases/assets/887846948",
+   "size": 68851731,
+   "digest": "sha256:1133b002d77fd62255073dda5af7297fe13db8612c0b7a54236b0fa1542f375e",
+   "content_type": "application/x-apple-diskimage",
+   "browser_download_url": "https://github.com/unjordi/OpenArsenal/releases/download/v0.2.2/OpenArsenal-0.2.2-macos-arm64.dmg"
+  },
+  {
+   "name": "OpenArsenal-0.2.2-windows-x64.exe",
+   "label": "",
+   "url": "https://api.github.com/repos/unjordi/OpenArsenal/releases/assets/887846953",
+   "size": 52813549,
+   "digest": "sha256:93bebc919284e9c54e05e436351da88a82be55e0783232f5bdfd2d2af58ce744",
+   "content_type": "application/octet-stream",
+   "browser_download_url": "https://github.com/unjordi/OpenArsenal/releases/download/v0.2.2/OpenArsenal-0.2.2-windows-x64.exe"
+  }
+ ]
+}

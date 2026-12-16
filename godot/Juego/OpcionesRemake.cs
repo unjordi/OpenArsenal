@@ -36,4 +36,31 @@ public static class OpcionesRemake
 			c.Save(Archivo);
 		}
 	}
+
+	/// <summary>Buscar en GitHub si hay versión nueva al abrir el juego (cierto por omisión). Sección «actualizacion», clave «buscar».</summary>
+	public static bool BuscarActualizaciones
+	{
+		get
+		{
+			var c = new ConfigFile();
+			return c.Load(Archivo) != Error.Ok || (bool)c.GetValue("actualizacion", "buscar", true);
+		}
+	}
+
+	/// <summary>La versión a la que el jugador dijo que no, y el día: «0.2.3 2026-12-16». Sección «actualizacion», clave «pospuesta».</summary>
+	public static string ActualizacionPospuesta
+	{
+		get
+		{
+			var c = new ConfigFile();
+			return c.Load(Archivo) == Error.Ok ? c.GetValue("actualizacion", "pospuesta", "").AsString() : "";
+		}
+		set
+		{
+			var c = new ConfigFile();
+			c.Load(Archivo);
+			c.SetValue("actualizacion", "pospuesta", value);
+			c.Save(Archivo);
+		}
+	}
 }

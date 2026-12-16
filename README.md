@@ -16,7 +16,7 @@ Motor libre, escrito desde cero en C# y Godot, para jugar **ARSENAL — Extended
 
 1. Baja el instalador de tu plataforma en [Releases](../../releases). · *Download the installer for your platform from [Releases](../../releases).*
 2. Instálalo y, cuando te lo pida, elige tu `arsenal2.adf` o un `.zip` que lo traiga. · *Install it and, when asked, pick your `arsenal2.adf` or a `.zip` containing it.*
-3. Para actualizar, instala la versión nueva encima: conserva tus partidas. · *To update, install the new version on top: it keeps your saved games.*
+3. Cuando haya una versión nueva, el juego te avisa en el menú y se actualiza solo si le dices que sí. Conserva tus partidas. · *When there is a new version, the game tells you in the menu and updates itself if you say yes. It keeps your saved games.*
 
 | Plataforma · Platform | Archivo · File | La primera vez · First launch |
 |---|---|---|
@@ -31,12 +31,12 @@ Los avisos de Windows y macOS salen porque los instaladores no están firmados. 
 
 ## ¿Encontraste un bug? · Found a bug?
 
-[Repórtalo aquí](../../issues/new/choose) con tres cosas: la versión que sale abajo a la derecha del menú (`v2.2.2D`), qué hacías y tu registro (`godot.log`). La plantilla dice dónde está.
+[Repórtalo aquí](../../issues/new/choose) con tres cosas: la versión que sale abajo a la derecha del menú (`v2.2.3D`), qué hacías y tu registro (`godot.log`). La plantilla dice dónde está.
 
-*[Report it here](../../issues/new/choose), in Spanish, English or French, with three things: the version at the bottom right of the menu (`v2.2.2D`), what you were doing and your log (`godot.log`). The template tells you where it is.*
+*[Report it here](../../issues/new/choose), in Spanish, English or French, with three things: the version at the bottom right of the menu (`v2.2.3D`), what you were doing and your log (`godot.log`). The template tells you where it is.*
 
-**La versión:** OpenArsenal 0.2.2 se ve dentro del juego como la siguiente del original, con la letra de tu copia: `v2.2.2D` o `v2.2.2H`.
-*__The version:__ OpenArsenal 0.2.2 shows up in the game as the original's next one, with your copy's letter: `v2.2.2D` or `v2.2.2H`.*
+**La versión:** OpenArsenal 0.2.3 se ve dentro del juego como la siguiente del original, con la letra de tu copia: `v2.2.3D` o `v2.2.3H`.
+*__The version:__ OpenArsenal 0.2.3 shows up in the game as the original's next one, with your copy's letter: `v2.2.3D` or `v2.2.3H`.*
 
 ## El código · The code
 

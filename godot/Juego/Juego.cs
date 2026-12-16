@@ -58,6 +58,7 @@ public partial class Juego : Node2D
 		EscalarVentana();
 		if (!Instalacion.PrimerArranque.Asegurar(this, null))   // el jugador abre la app sin argumentos: sin datos pide su copia original
 			return;
+		Instalacion.Actualizador.Buscar();
 		PartidasGuardadas.AlArrancar();   // FUN_00403803, sin integrar al .far ni el tope de 50
 		PintorGodot.ArchivoFuentes ??= Path.Combine(Datos.V2(), "graficos", "fuentes", "arsfonts.pcx");
 		lineas = Datos.Mensajes();
