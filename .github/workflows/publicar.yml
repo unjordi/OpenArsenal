@@ -86,8 +86,13 @@ jobs:
           $p = Start-Process $exe -ArgumentList '/S' -Wait -PassThru
           if ($p.ExitCode -ne 0 -or -not (Test-Path "$juego\OpenArsenal.exe")) { throw "no instaló ($($p.ExitCode))" }
           $g = Start-Process "$juego\OpenArsenal.exe" -ArgumentList '--headless' -PassThru
-          Start-Sleep 20; Stop-Process -Id $g.Id -Force -ErrorAction SilentlyContinue
-          $log = Get-Content "$env:APPDATA\Godot\app_userdata\OpenArsenal\logs\godot.log" -Raw; $log
+          $ruta = "$env:APPDATA\Godot\app_userdata\OpenArsenal\logs\godot.log"
+          for ($i = 0; $i -lt 120 -and -not $g.HasExited; $i++) {
+            if ((Test-Path $ruta) -and (Select-String -Path $ruta -SimpleMatch 'sin datos: pide la copia original' -Quiet)) { break }
+            Start-Sleep 1
+          }
+          Stop-Process -Id $g.Id -Force -ErrorAction SilentlyContinue
+          $log = Get-Content $ruta -Raw; $log
           if ($log -notmatch 'sin datos: pide la copia original') { throw 'el juego no llegó a pedir la copia' }
           Start-Process "$juego\desinstalar.exe" -ArgumentList '/S', '/PURGAR' -Wait; Start-Sleep 5
           if (Test-Path "$juego\OpenArsenal.exe") { throw 'no desinstaló' }
@@ -115,7 +120,8 @@ jobs:
         run: |
           hdiutil attach -quiet -nobrowse -mountpoint /tmp/oa dist/instaladores/*.dmg; cp -R /tmp/oa/OpenArsenal.app /tmp/; hdiutil detach -quiet /tmp/oa
           codesign --verify --deep /tmp/OpenArsenal.app
-          /tmp/OpenArsenal.app/Contents/MacOS/OpenArsenal --headless >/tmp/juego.log 2>&1 & P=$!; sleep 20; kill $P || true
+          /tmp/OpenArsenal.app/Contents/MacOS/OpenArsenal --headless >/tmp/juego.log 2>&1 & P=$!
+          for _ in $(seq 120); do grep -q "sin datos: pide la copia original" /tmp/juego.log && break; kill -0 $P 2>/dev/null || break; sleep 1; done; kill $P || true
           cat /tmp/juego.log; grep -q "sin datos: pide la copia original" /tmp/juego.log
       - uses: actions/upload-artifact@v4
         with: { name: macos, path: dist/instaladores/*, if-no-files-found: error }
