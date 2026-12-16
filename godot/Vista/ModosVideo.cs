@@ -199,6 +199,13 @@ namespace OpenArsenal.Godot.Vista
 
 		static ImageTexture cursorTransparente;
 
+		static void SoltarCursor()
+		{
+			Input.SetCustomMouseCursor(null);
+			cursorTransparente?.Dispose();
+			cursorTransparente = null;
+		}
+
 		/// <summary>El puntero del sistema: en pantalla completa encerrado y oculto, como en el exe; en ventana (NOTA DEL REMAKE) libre, con un cursor
 		/// transparente solo sobre el juego (que dibuja el suyo): el modo «oculto» de Godot en macOS lo esconde en toda la pantalla. En macOS el
 		/// encierro de Godot (CONFINED) mueve el cursor él mismo con deltas y CGWarpMouseCursorPosition y lo desvía: ahí el puntero queda libre y
@@ -212,7 +219,12 @@ namespace OpenArsenal.Godot.Vista
 				return;
 			}
 
-			cursorTransparente ??= ImageTexture.CreateFromImage(Image.CreateEmpty(1, 1, false, Image.Format.Rgba8));
+			if (cursorTransparente == null)
+			{
+				cursorTransparente = ImageTexture.CreateFromImage(Image.CreateEmpty(1, 1, false, Image.Format.Rgba8));
+				ventana.GetTree().Root.TreeExiting += SoltarCursor;   // al cerrar, antes que el servidor de dibujo: si no, queda una textura sin soltar
+			}
+
 			Input.SetCustomMouseCursor(cursorTransparente);
 			Input.MouseMode = Input.MouseModeEnum.Visible;
 			if (completa && ventana.GetNodeOrNull<ConfinadorRaton>(nameof(ConfinadorRaton)) == null)

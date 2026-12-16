@@ -63,7 +63,7 @@ if [ -e "$COPIA" ]; then
   { grep -q "importando" /tmp/op-1.log && grep -q "\[openarsenal\] menú principal" /tmp/op-1.log && sin_errores /tmp/op-1.log; } \
     && ok "primer arranque sin argumentos con la copia: importa y llega al menú principal, sin errores" || { mal "primer arranque"; tail -4 /tmp/op-1.log; }
   [ -f "$DATOS/datos/importado.txt" ] && [ -f "$H/.config/OpenArsenal/original.txt" ] && ok "queda la marca del import y la ruta de la copia" || mal "marca del import"
-  [ "$(ls "$DATOS/datos/originales/unidades" 2>/dev/null | wc -l)" = 288 ] && [ "$(ls "$DATOS/datos/originales/fuentes" 2>/dev/null | wc -l)" = 14 ] && ok "originales/unidades (288) y fuentes (14) importados" || mal "unidades o fuentes sin importar"
+  [ "$(ls "$DATOS/datos/originales/unidades" 2>/dev/null | wc -l)" = 304 ] && [ "$(ls "$DATOS/datos/originales/fuentes" 2>/dev/null | wc -l)" = 14 ] && ok "originales/unidades (304: 19 por 16 rumbos) y fuentes (14) importados" || mal "unidades o fuentes sin importar"
   rm -f "$H/.local/share/godot/app_userdata/OpenArsenal/remake.cfg"   # el jugador real: sin ganchos de prueba
   arrancar /tmp/op-2.log 120 "\[openarsenal\] menú principal" HOME="$H"
   { grep -q "\[openarsenal\] menú principal" /tmp/op-2.log && ! grep -q "importando\|sin datos" /tmp/op-2.log && sin_errores /tmp/op-2.log; } \

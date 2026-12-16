@@ -4,7 +4,7 @@
 
 **Con código:**
 1. Abre un issue o comenta en uno que exista, para no trabajar doble.
-2. Haz tu rama desde `develop` y manda el pull request a `develop`.
+2. Haz tu rama desde `main` y manda el pull request a `main`.
 3. Las pruebas tienen que pasar: `dotnet test` (ver [docs/compilar.md](docs/compilar.md)).
 
 ## Reglas
