@@ -71,11 +71,14 @@ La versión 0.2.3 de OpenArsenal se ve dentro del juego como `v2.2.3D` o `v2.2.3
 
 Cuatro capas, y cada una solo conoce a las de abajo:
 
-```mermaid
-flowchart LR
-  G["<b>godot</b><br>dibuja y suena"] --> P["<b>presentacion</b><br>la interfaz, en números"] --> M["<b>motor</b><br>la partida"] --> L["<b>logica</b><br>las reglas"]
-  I["<b>importador</b><br>lee tu copia"] --> G
-```
+| Carpeta | Qué hace |
+|---|---|
+| `godot` | Dibuja y suena |
+| `presentacion` | La interfaz, en números |
+| `motor` | La partida |
+| `logica` | Las reglas |
+
+Aparte, `importador` lee tu copia.
 
 [Arquitectura](docs/arquitectura.md) · [Compilar y probar](docs/compilar.md) · [Diferencias con el original](docs/diferencias-con-el-exe.md) · [Cómo ayudar](CONTRIBUTING.md) · [Cambios](CAMBIOS.md)
 
@@ -161,7 +164,16 @@ OpenArsenal 0.2.3 shows up in the game as `v2.2.3D` or `v2.2.3H`: it continues t
 
 ### The code
 
-Four layers, each knowing only the ones below: `godot` (draws and plays sound) → `presentacion` (the interface, in numbers) → `motor` (the match) → `logica` (the rules). `importador` reads your copy. Comments and docs are in Spanish.
+Four layers, each knowing only the ones below:
+
+| Folder | What it does |
+|---|---|
+| `godot` | Draws and plays sound |
+| `presentacion` | The interface, in numbers |
+| `motor` | The match |
+| `logica` | The rules |
+
+Separately, `importador` reads your copy. Comments and docs are in Spanish.
 
 [Architecture](docs/arquitectura.md) · [Build and test](docs/compilar.md) · [Differences from the original](docs/diferencias-con-el-exe.md) · [How to help](CONTRIBUTING.md) · [Changes](CAMBIOS.md)
 
