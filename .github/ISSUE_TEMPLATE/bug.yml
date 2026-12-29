@@ -1,35 +1,37 @@
-name: Reportar un bug / Report a bug
-description: Algo no funciona o no se comporta como en el original
+name: Report a bug / Reportar un bug
+description: Something is broken or does not behave like the original · Algo no funciona o no se comporta como en el original
 labels: [bug]
 body:
   - type: input
     id: version
     attributes:
-      label: Versión / Version
-      description: "Abajo a la derecha del menú principal · bottom right of the main menu"
+      label: Version / Versión
+      description: "Bottom right of the main menu · abajo a la derecha del menú principal"
       placeholder: v2.2.3D
     validations: { required: true }
   - type: dropdown
     id: sistema
     attributes:
-      label: Sistema / System
+      label: System / Sistema
       options: [Windows, macOS, Linux]
     validations: { required: true }
   - type: textarea
     id: pasos
     attributes:
-      label: Qué hacías y qué pasó / What you did and what happened
-      description: "Si sabes qué hace el original en ese caso, dilo · if you know what the original does, tell us"
+      label: What you did and what happened / Qué hacías y qué pasó
+      description: "If you know what the original does in that case, tell us · si sabes qué hace el original en ese caso, dilo"
     validations: { required: true }
   - type: textarea
     id: registro
     attributes:
-      label: Registro / Log (godot.log)
+      label: Log / Registro (godot.log)
       description: |
+        Drag the `godot.log` file here. It covers the last time you opened the game, so take it before opening it again. It may contain your user name in the paths.
+
         Arrastra aquí el archivo `godot.log`. Es la última vez que abriste el juego, así que tómalo antes de volver a abrirlo. Puede traer el nombre de tu usuario en las rutas.
-        - Windows: menú Inicio → OpenArsenal → Registros de OpenArsenal
+        - Windows: Start menu · menú Inicio → OpenArsenal → Registros de OpenArsenal
         - macOS: `~/Library/Application Support/OpenArsenal/logs`
         - Linux: `~/.local/share/OpenArsenal/logs`
   - type: markdown
     attributes:
-      value: "Por favor no subas archivos del juego original (`.adf`, `.gam`, mapas). Please do not upload original game files."
+      value: "Please do not upload original game files (`.adf`, `.gam`, maps). Por favor no subas archivos del juego original."
