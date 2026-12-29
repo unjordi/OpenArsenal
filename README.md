@@ -87,7 +87,7 @@ La versión 0.2.3 de OpenArsenal se ve dentro del juego como `v2.2.3D`, `v2.2.3H
 
 ### Créditos
 
-**El juego original.** ARSENAL — Extended Power © 1995–2004 Tactical Soft Inc., Islas de la Magdalena, Quebec, Canadá.
+**El juego original.** ARSENAL — Extended Power © 2002–2012 Tactical Soft Inc., Islas de la Magdalena, Quebec, Canadá.
 
 | | |
 |---|---|
@@ -183,7 +183,7 @@ OpenArsenal 0.2.3 shows up in the game as `v2.2.3D`, `v2.2.3H` or `v2.2.3J`: it 
 
 ### Credits
 
-**The original game.** ARSENAL — Extended Power © 1995–2004 Tactical Soft Inc., Magdalen Islands, Quebec, Canada.
+**The original game.** ARSENAL — Extended Power © 2002–2012 Tactical Soft Inc., Magdalen Islands, Quebec, Canada.
 
 | | |
 |---|---|
