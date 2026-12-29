@@ -3,116 +3,19 @@
 <a id="openarsenal"></a>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="portada-noche.png">
-  <img src="portada.png" alt="OpenArsenal: ARSENAL - Extended Power, en tu computadora de hoy">
+  <img src="portada.png" alt="OpenArsenal: ARSENAL - Extended Power, on today's computers">
 </picture>
 
-**ARSENAL — Extended Power, en tu computadora de hoy.**<br>
-*ARSENAL — Extended Power, on today's computers.*
+**ARSENAL — Extended Power, on today's computers.**<br>
+*ARSENAL — Extended Power, en tu computadora de hoy.*
 
-[![Descargar · Download](https://img.shields.io/github/v/release/unjordi/OpenArsenal?label=descargar%20%C2%B7%20download&color=ac0101)](../../releases/latest)
+[![Download · Descargar](https://img.shields.io/github/v/release/unjordi/OpenArsenal?label=download%20%C2%B7%20descargar&color=ac0101)](../../releases/latest)
 
 Windows · macOS · Linux
 
-**[Español](#español)** · **[English](#english)**
+**[English](#english)** · **[Español](#español)**
 
 </div>
-
----
-
-## Español
-
-**ARSENAL — Extended Power** es un juego de estrategia en tiempo real creado por Éric Mathiault y publicado por Tactical Soft: levantas tu base, extraes recursos, investigas, negocias alianzas y peleas por tierra, mar y aire.
-
-**OpenArsenal** es un motor gratuito, con código propio escrito estudiando el programa original, para jugarlo con tu propia copia en un sistema moderno. La meta es que se juegue igual que el original.
-
-- **Ya funciona:** partida de un jugador, campañas, generador de escenarios y editor.
-- **Sigue:** el multijugador.
-
-[Lo que necesitas](#lo-que-necesitas) · [Instalar](#instalar) · [Actualizar y desinstalar](#actualizar-y-desinstalar) · [Reportar un bug](#reportar-un-bug) · [Créditos](#créditos) · [Licencia](#licencia)
-
-### Lo que necesitas
-
-**Tu propia copia de ARSENAL — Extended Power**, versión 2.0D, 2.0H o 2.0J. OpenArsenal no trae gráficos, sonidos, mapas ni textos del juego: los lee del archivo `arsenal2.adf`, que está en la carpeta donde instalaste el original.
-
-- **La demo no basta:** su `arsenal2.adf` viene sin los gráficos ni los mapas del juego completo.
-- **¿No lo tienes?** Se compra en [tacticalsoft.com](http://www.tacticalsoft.com/arsenal2/purchase/e_purchase.html). Si te gusta, cómpralo: así apoyas a su autor. Y luego usa OpenArsenal para poder jugarlo. 😅
-- **Respeta su licencia:** es para una sola computadora, la que registraste con Tactical Soft. Usa OpenArsenal solo en esa. Para cambiar de computadora, registra la nueva con Tactical Soft y borra la copia de la anterior. OpenArsenal no sustituye esa licencia.
-
-### Instalar
-
-1. Ten a la mano tu `arsenal2.adf`, o un `.zip` que lo traiga.
-2. Baja el archivo de tu sistema en [**Releases**](../../releases/latest).
-3. Sigue el renglón que te toca:
-
-| Sistema | Archivo | Cómo se instala | Si el sistema lo bloquea |
-|---|---|---|---|
-| **Windows** (x64) | `.exe` | Ábrelo. El instalador te pide tu copia de ARSENAL y deja el juego listo. No necesita permisos de administrador. | "Windows protegió su PC": *Más información → Ejecutar de todas formas*. |
-| **macOS** (Apple Silicon) | `.dmg` | Abre el `.dmg` y haz doble clic en OpenArsenal: te pide tu copia y queda en Aplicaciones. También puedes arrastrarlo. | *Ajustes → Privacidad y seguridad → Abrir de todos modos*. |
-| **Linux** (x64) | `.AppImage` | No se instala: guárdalo donde quieras y ábrelo con doble clic. Te pide tu copia la primera vez y se agrega solo a tu menú de aplicaciones. | Clic derecho → *Propiedades* → permitir que se ejecute. |
-
-El bloqueo aparece porque los instaladores no están firmados.
-
-**La música de ARSENAL — Taste of Power**, si tienes su CD: al instalar, elige también su imagen (`.cue` o `.bin`) y sus canciones aparecen en la rocola. Es opcional.
-
-**Tus perfiles del original** (`.apf`) se traen solos si están junto a tu `arsenal2.adf`; si los tienes en otra carpeta, dísela al instalador.
-
-**Tu propia música** (`.mp3`): en el menú, Options → Music, elige la carpeta donde ya la tienes. El juego la toca desde ahí: no la copia ni la borra.
-
-Lo tuyo queda en una sola carpeta, con `perfiles` y `partidas`:
-
-| Sistema | Carpeta |
-|---|---|
-| **Windows** | `%APPDATA%\OpenArsenal` (menú Inicio → OpenArsenal → Mis partidas y perfiles) |
-| **macOS** | `~/Library/Application Support/OpenArsenal` |
-| **Linux** | `~/.local/share/OpenArsenal` |
-
-### Actualizar y desinstalar
-
-**Actualizar:** cuando hay una versión nueva, el juego te avisa en el menú y se actualiza solo si le dices que sí. Tus partidas se conservan.
-
-**Desinstalar:**
-
-| Sistema | Cómo |
-|---|---|
-| **Windows** | Menú Inicio → OpenArsenal → Desinstalar OpenArsenal. |
-| **macOS** | En el juego: Options → Uninstall. Todo va a la Papelera y se quita del Dock. |
-| **Linux** | Igual que en macOS: Options → Uninstall. |
-
-En los tres, lo tuyo queda en una carpeta `OpenArsenal` del Escritorio: tu `arsenal2.adf`, jugadores, partidas, escenarios propios y récords. Si no lo quieres, desmarca la casilla.
-
-### Reportar un bug
-
-[Repórtalo aquí](../../issues/new/choose) con tres cosas: la versión que sale abajo a la derecha del menú, qué hacías y tu registro (`godot.log`). La plantilla te dice dónde está.
-
-La versión 0.2.3 de OpenArsenal se ve dentro del juego como `v2.2.3D`, `v2.2.3H` o `v2.2.3J`: continúa la numeración del original y lleva la letra de tu copia.
-
-### Créditos
-
-**El juego original.** ARSENAL — Extended Power © 2002–2012 Tactical Soft Inc., Islas de la Magdalena, Quebec, Canadá.
-
-| | |
-|---|---|
-| Idea, dirección y escenarios | **Éric Mathiault** |
-| Programación | **Éric Mathiault**, Xavier Andreani |
-| Gráficos | **Romuald Genevois**, David Castellano, Danny Despres, Mark Radford |
-| Música que suena en OpenArsenal | **Alexel** |
-| Grabación de voces y efectos | **Éric Mathiault** |
-
-Las voces, las traducciones y los agradecimientos están en los créditos del propio juego, que OpenArsenal muestra completos desde tu copia: elige EXIT en el menú principal.
-
-**OpenArsenal.** Lo hace [unjordi](https://github.com/unjordi), con:
-
-- [Godot Engine](https://godotengine.org), de Juan Linietsky, Ariel Manzur y sus colaboradores ([MIT](https://godotengine.org/license))
-- [.NET](https://dotnet.microsoft.com), de la .NET Foundation y sus colaboradores ([MIT](https://github.com/dotnet/runtime/blob/main/LICENSE.TXT))
-- [NSIS](https://nsis.sourceforge.io), para el instalador de Windows y [AppImage](https://appimage.org), para el de Linux
-
-### Licencia
-
-OpenArsenal es gratis para usarse y compartirse tal cual ([licencia](LICENSE)). Eso no cubre nada de ARSENAL: los derechos del juego original son de sus dueños.
-
-OpenArsenal es un proyecto de fans, no oficial, gratuito y sin fines de lucro. No está afiliado a Éric Mathiault ni a Tactical Soft, ni a ninguna otra marca llamada Arsenal.
-
-<div align="right"><a href="#openarsenal">↑ Arriba</a></div>
 
 ---
 
@@ -210,3 +113,100 @@ OpenArsenal is free to use and to share as is ([license](LICENSE)). That covers 
 OpenArsenal is an unofficial, free, non-profit fan project. It is not affiliated with Éric Mathiault or Tactical Soft, nor with any other brand named Arsenal.
 
 <div align="right"><a href="#openarsenal">↑ Top</a></div>
+
+---
+
+## Español
+
+**ARSENAL — Extended Power** es un juego de estrategia en tiempo real creado por Éric Mathiault y publicado por Tactical Soft: levantas tu base, extraes recursos, investigas, negocias alianzas y peleas por tierra, mar y aire.
+
+**OpenArsenal** es un motor gratuito, con código propio escrito estudiando el programa original, para jugarlo con tu propia copia en un sistema moderno. La meta es que se juegue igual que el original.
+
+- **Ya funciona:** partida de un jugador, campañas, generador de escenarios y editor.
+- **Sigue:** el multijugador.
+
+[Lo que necesitas](#lo-que-necesitas) · [Instalar](#instalar) · [Actualizar y desinstalar](#actualizar-y-desinstalar) · [Reportar un bug](#reportar-un-bug) · [Créditos](#créditos) · [Licencia](#licencia)
+
+### Lo que necesitas
+
+**Tu propia copia de ARSENAL — Extended Power**, versión 2.0D, 2.0H o 2.0J. OpenArsenal no trae gráficos, sonidos, mapas ni textos del juego: los lee del archivo `arsenal2.adf`, que está en la carpeta donde instalaste el original.
+
+- **La demo no basta:** su `arsenal2.adf` viene sin los gráficos ni los mapas del juego completo.
+- **¿No lo tienes?** Se compra en [tacticalsoft.com](http://www.tacticalsoft.com/arsenal2/purchase/e_purchase.html). Si te gusta, cómpralo: así apoyas a su autor. Y luego usa OpenArsenal para poder jugarlo. 😅
+- **Respeta su licencia:** es para una sola computadora, la que registraste con Tactical Soft. Usa OpenArsenal solo en esa. Para cambiar de computadora, registra la nueva con Tactical Soft y borra la copia de la anterior. OpenArsenal no sustituye esa licencia.
+
+### Instalar
+
+1. Ten a la mano tu `arsenal2.adf`, o un `.zip` que lo traiga.
+2. Baja el archivo de tu sistema en [**Releases**](../../releases/latest).
+3. Sigue el renglón que te toca:
+
+| Sistema | Archivo | Cómo se instala | Si el sistema lo bloquea |
+|---|---|---|---|
+| **Windows** (x64) | `.exe` | Ábrelo. El instalador te pide tu copia de ARSENAL y deja el juego listo. No necesita permisos de administrador. | "Windows protegió su PC": *Más información → Ejecutar de todas formas*. |
+| **macOS** (Apple Silicon) | `.dmg` | Abre el `.dmg` y haz doble clic en OpenArsenal: te pide tu copia y queda en Aplicaciones. También puedes arrastrarlo. | *Ajustes → Privacidad y seguridad → Abrir de todos modos*. |
+| **Linux** (x64) | `.AppImage` | No se instala: guárdalo donde quieras y ábrelo con doble clic. Te pide tu copia la primera vez y se agrega solo a tu menú de aplicaciones. | Clic derecho → *Propiedades* → permitir que se ejecute. |
+
+El bloqueo aparece porque los instaladores no están firmados.
+
+**La música de ARSENAL — Taste of Power**, si tienes su CD: al instalar, elige también su imagen (`.cue` o `.bin`) y sus canciones aparecen en la rocola. Es opcional.
+
+**Tus perfiles del original** (`.apf`) se traen solos si están junto a tu `arsenal2.adf`; si los tienes en otra carpeta, dísela al instalador.
+
+**Tu propia música** (`.mp3`): en el menú, Options → Music, elige la carpeta donde ya la tienes. El juego la toca desde ahí: no la copia ni la borra.
+
+Lo tuyo queda en una sola carpeta, con `perfiles` y `partidas`:
+
+| Sistema | Carpeta |
+|---|---|
+| **Windows** | `%APPDATA%\OpenArsenal` (menú Inicio → OpenArsenal → Mis partidas y perfiles) |
+| **macOS** | `~/Library/Application Support/OpenArsenal` |
+| **Linux** | `~/.local/share/OpenArsenal` |
+
+### Actualizar y desinstalar
+
+**Actualizar:** cuando hay una versión nueva, el juego te avisa en el menú y se actualiza solo si le dices que sí. Tus partidas se conservan.
+
+**Desinstalar:**
+
+| Sistema | Cómo |
+|---|---|
+| **Windows** | Menú Inicio → OpenArsenal → Desinstalar OpenArsenal. |
+| **macOS** | En el juego: Options → Uninstall. Todo va a la Papelera y se quita del Dock. |
+| **Linux** | Igual que en macOS: Options → Uninstall. |
+
+En los tres, lo tuyo queda en una carpeta `OpenArsenal` del Escritorio: tu `arsenal2.adf`, jugadores, partidas, escenarios propios y récords. Si no lo quieres, desmarca la casilla.
+
+### Reportar un bug
+
+[Repórtalo aquí](../../issues/new/choose) con tres cosas: la versión que sale abajo a la derecha del menú, qué hacías y tu registro (`godot.log`). La plantilla te dice dónde está.
+
+La versión 0.2.3 de OpenArsenal se ve dentro del juego como `v2.2.3D`, `v2.2.3H` o `v2.2.3J`: continúa la numeración del original y lleva la letra de tu copia.
+
+### Créditos
+
+**El juego original.** ARSENAL — Extended Power © 2002–2012 Tactical Soft Inc., Islas de la Magdalena, Quebec, Canadá.
+
+| | |
+|---|---|
+| Idea, dirección y escenarios | **Éric Mathiault** |
+| Programación | **Éric Mathiault**, Xavier Andreani |
+| Gráficos | **Romuald Genevois**, David Castellano, Danny Despres, Mark Radford |
+| Música que suena en OpenArsenal | **Alexel** |
+| Grabación de voces y efectos | **Éric Mathiault** |
+
+Las voces, las traducciones y los agradecimientos están en los créditos del propio juego, que OpenArsenal muestra completos desde tu copia: elige EXIT en el menú principal.
+
+**OpenArsenal.** Lo hace [unjordi](https://github.com/unjordi), con:
+
+- [Godot Engine](https://godotengine.org), de Juan Linietsky, Ariel Manzur y sus colaboradores ([MIT](https://godotengine.org/license))
+- [.NET](https://dotnet.microsoft.com), de la .NET Foundation y sus colaboradores ([MIT](https://github.com/dotnet/runtime/blob/main/LICENSE.TXT))
+- [NSIS](https://nsis.sourceforge.io), para el instalador de Windows y [AppImage](https://appimage.org), para el de Linux
+
+### Licencia
+
+OpenArsenal es gratis para usarse y compartirse tal cual ([licencia](LICENSE)). Eso no cubre nada de ARSENAL: los derechos del juego original son de sus dueños.
+
+OpenArsenal es un proyecto de fans, no oficial, gratuito y sin fines de lucro. No está afiliado a Éric Mathiault ni a Tactical Soft, ni a ninguna otra marca llamada Arsenal.
+
+<div align="right"><a href="#openarsenal">↑ Arriba</a></div>
