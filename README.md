@@ -36,6 +36,7 @@ Windows · macOS · Linux
 
 - **La demo no basta:** su `arsenal2.adf` viene sin los gráficos ni los mapas del juego completo.
 - **¿No lo tienes?** Se compra en [tacticalsoft.com](http://www.tacticalsoft.com/arsenal2/purchase/e_purchase.html). Si te gusta, cómpralo, y luego usa OpenArsenal para poder jugarlo. 😅
+- **Respeta su licencia:** es para una sola computadora, la que registraste con Tactical Soft. Usa OpenArsenal solo en esa. Para cambiar de computadora, registra la nueva con Tactical Soft y borra la copia de la anterior. OpenArsenal no sustituye esa licencia.
 
 ### Instalar
 
@@ -132,6 +133,7 @@ OpenArsenal es un proyecto de fans, no oficial, gratuito y sin fines de lucro. N
 
 - **The demo is not enough:** its `arsenal2.adf` lacks the graphics and maps of the full game.
 - **Don't have it?** It is sold at [tacticalsoft.com](http://www.tacticalsoft.com/arsenal2/purchase/e_purchase.html). If you like it, buy it, and then use OpenArsenal to actually play it. 😅
+- **Respect its license:** it covers a single computer, the one you registered with Tactical Soft. Use OpenArsenal only on that one. To change computers, register the new one with Tactical Soft and delete the copy from the old one. OpenArsenal does not replace that license.
 
 ### Install
 
