@@ -49,6 +49,8 @@ And with that same copy, OpenArsenal gives you:
 
 - **Windows, Mac and Linux.**
 - **Any window size:** the game adapts its resolution to it, with several zoom levels for the HUD.
+- **Boxes that fit their text:** long names and big guns no longer run over each other, and resting the mouse on a button tells you everything it costs.
+- **French and German that fit:** the game's drawers widen when a label needs it.
 - **Your own music** in the jukebox, from any folder.
 - **The rules you prefer:** those of version D, or those of H and J.
 - **The cheats of the first ARSENAL,** if you want them.
@@ -166,6 +168,8 @@ Y con esa misma copia, OpenArsenal te da:
 
 - **Windows, Mac y Linux.**
 - **Cualquier tamaño de ventana:** el juego ajusta su resolución, con varios tamaños de HUD.
+- **Recuadros a la medida de su texto:** los nombres largos y las armas ya no se enciman, y al dejar el ratón sobre un botón te dice todo lo que cuesta.
+- **Francés y alemán sin textos desbordados:** los cajones del juego se ensanchan cuando un rótulo lo necesita.
 - **Tu propia música** en la rocola, desde la carpeta que quieras.
 - **Las reglas que prefieras:** las de la versión D, o las de la H y la J.
 - **Los trucos del primer ARSENAL,** si los quieres.
