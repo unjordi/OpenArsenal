@@ -37,7 +37,7 @@ Windows · macOS · Linux
 **Your own copy of ARSENAL — Extended Power**, version 2.0D, 2.0H or 2.0J. The graphics, sounds, maps and texts are not included: OpenArsenal reads them from `arsenal2.adf`, in the folder where you installed the original.
 
 - **Don't have it?** It is sold at [tacticalsoft.com](http://www.tacticalsoft.com/arsenal2/purchase/e_purchase.html). If you like it, buy it: that supports its author. Then come back here to play it. 😉
-- **Respect its license:** it covers a single computer, the one you registered with Tactical Soft. Use OpenArsenal only on that one. To change computers, register the new one with Tactical Soft and delete the copy from the old one. OpenArsenal does not replace that license.
+- **Its license is between you and Tactical Soft:** it covers one copy, on the one computer you register with them. OpenArsenal does not replace it or extend it.
 
 ### Already have the original?
 
@@ -169,7 +169,7 @@ OpenArsenal is an unofficial, free, non-profit fan project. It is not affiliated
 **Tu propia copia de ARSENAL — Extended Power**, versión 2.0D, 2.0H o 2.0J. Los gráficos, sonidos, mapas y textos no vienen incluidos: OpenArsenal los lee de `arsenal2.adf`, en la carpeta donde instalaste el original.
 
 - **¿No lo tienes?** Se compra en [tacticalsoft.com](http://www.tacticalsoft.com/arsenal2/purchase/e_purchase.html). Si te gusta, cómpralo: así apoyas a su autor. Y luego regresa por OpenArsenal para jugarlo. 😉
-- **Respeta su licencia:** es para una sola computadora, la que registraste con Tactical Soft. Usa OpenArsenal solo en esa. Para cambiar de computadora, registra la nueva con Tactical Soft y borra la copia de la anterior. OpenArsenal no sustituye esa licencia.
+- **Su licencia es entre Tactical Soft y tú:** es para una copia, en la única computadora que registres con ellos. OpenArsenal no la sustituye ni la amplía.
 
 ### ¿Ya tienes el original?
 
