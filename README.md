@@ -82,7 +82,7 @@ The block appears because the installers are not signed.
 
 **Your own music** (`.mp3`): in the menu, Options → Music, choose the folder where you already keep it. The game plays it from there: it never copies or deletes it.
 
-**The cheats of ARSENAL — Taste of Power** (CRESUS, EUREKA, SPOUTNIK…): off by default. In the menu, Options → Rules, tick Cheats; they work in the games you start after that, and you type the word while playing. A game with cheats leaves your career, reputation and records as they were, and does not move a campaign forward.
+**The cheats of ARSENAL — Taste of Power** (BULLIT, CYBORG, SUCKER…): off by default. In the menu, Options → Rules, tick Cheats; they work in the games you start after that, and you type the word while playing. A game with cheats leaves your career, reputation and records as they were, and does not move a campaign forward.
 
 Everything of yours lives in one folder, with `perfiles` (profiles) and `partidas` (saved games):
 
@@ -207,7 +207,7 @@ El bloqueo aparece porque los instaladores no están firmados.
 
 **Tu propia música** (`.mp3`): en el menú, Options → Music, elige la carpeta donde ya la tienes. El juego la toca desde ahí: no la copia ni la borra.
 
-**Los trucos de ARSENAL — Taste of Power** (CRESUS, EUREKA, SPOUTNIK…): vienen apagados. En el menú, Options → Rules, marca Cheats; valen en las partidas que empieces después, y la palabra se teclea jugando. Una partida con trucos deja tu carrera, tu reputación y tus récords como estaban, y no avanza una campaña.
+**Los trucos de ARSENAL — Taste of Power** (BULLIT, CYBORG, SUCKER…): vienen apagados. En el menú, Options → Rules, marca Cheats; valen en las partidas que empieces después, y la palabra se teclea jugando. Una partida con trucos deja tu carrera, tu reputación y tus récords como estaban, y no avanza una campaña.
 
 Lo tuyo queda en una sola carpeta, con `perfiles` y `partidas`:
 
