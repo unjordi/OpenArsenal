@@ -23,7 +23,9 @@ Windows · macOS · Linux
 
 **ARSENAL — Extended Power** is a real-time strategy game created by Éric Mathiault and published by Tactical Soft: build your base, mine resources, research, negotiate alliances and fight on land, at sea and in the air.
 
-**OpenArsenal** is a free-of-charge engine, with its own code written by studying the original program, to play it with your own copy on a modern system. The goal is for it to play just like the original. **It does not work without an original copy of ARSENAL.**
+**OpenArsenal** is a free-of-charge engine, with its own code written by studying the original program, to play it with your own copy on a modern system. The goal is for it to play just like the original.
+
+**OpenArsenal requires the original files of ARSENAL — Extended Power to run.** You can buy the game at [tacticalsoft.com](http://www.tacticalsoft.com/arsenal2/purchase/e_purchase.html).
 
 - **Working:** single player, campaigns, scenario generator and editor.
 - **Next:** multiplayer.
@@ -32,7 +34,7 @@ Windows · macOS · Linux
 
 ### What you need
 
-**Your own copy of ARSENAL — Extended Power**, version 2.0D, 2.0H or 2.0J. OpenArsenal ships none of the game's graphics, sounds, maps or texts: it reads them from the `arsenal2.adf` file in the folder where you installed the original.
+**Your own copy of ARSENAL — Extended Power**, version 2.0D, 2.0H or 2.0J. The graphics, sounds, maps and texts are not included: OpenArsenal reads them from `arsenal2.adf`, in the folder where you installed the original.
 
 - **Don't have it?** It is sold at [tacticalsoft.com](http://www.tacticalsoft.com/arsenal2/purchase/e_purchase.html). If you like it, buy it: that supports its author. Then come back here to play it. 😉
 - **Respect its license:** it covers a single computer, the one you registered with Tactical Soft. Use OpenArsenal only on that one. To change computers, register the new one with Tactical Soft and delete the copy from the old one. OpenArsenal does not replace that license.
@@ -144,7 +146,9 @@ OpenArsenal is an unofficial, free, non-profit fan project. It is not affiliated
 
 **ARSENAL — Extended Power** es un juego de estrategia en tiempo real creado por Éric Mathiault y publicado por Tactical Soft: levantas tu base, extraes recursos, investigas, negocias alianzas y peleas por tierra, mar y aire.
 
-**OpenArsenal** es un motor gratuito, con código propio escrito estudiando el programa original, para jugarlo con tu propia copia en un sistema moderno. La meta es que se juegue igual que el original. **Sin una copia original de ARSENAL no funciona.**
+**OpenArsenal** es un motor gratuito, con código propio escrito estudiando el programa original, para jugarlo con tu propia copia en un sistema moderno. La meta es que se juegue igual que el original.
+
+**OpenArsenal necesita los archivos originales de ARSENAL — Extended Power para funcionar.** El juego se compra en [tacticalsoft.com](http://www.tacticalsoft.com/arsenal2/purchase/e_purchase.html).
 
 - **Ya funciona:** partida de un jugador, campañas, generador de escenarios y editor.
 - **Sigue:** el multijugador.
@@ -153,7 +157,7 @@ OpenArsenal is an unofficial, free, non-profit fan project. It is not affiliated
 
 ### Lo que necesitas
 
-**Tu propia copia de ARSENAL — Extended Power**, versión 2.0D, 2.0H o 2.0J. OpenArsenal no trae gráficos, sonidos, mapas ni textos del juego: los lee del archivo `arsenal2.adf`, que está en la carpeta donde instalaste el original.
+**Tu propia copia de ARSENAL — Extended Power**, versión 2.0D, 2.0H o 2.0J. Los gráficos, sonidos, mapas y textos no vienen incluidos: OpenArsenal los lee de `arsenal2.adf`, en la carpeta donde instalaste el original.
 
 - **¿No lo tienes?** Se compra en [tacticalsoft.com](http://www.tacticalsoft.com/arsenal2/purchase/e_purchase.html). Si te gusta, cómpralo: así apoyas a su autor. Y luego regresa por OpenArsenal para jugarlo. 😉
 - **Respeta su licencia:** es para una sola computadora, la que registraste con Tactical Soft. Usa OpenArsenal solo en esa. Para cambiar de computadora, registra la nueva con Tactical Soft y borra la copia de la anterior. OpenArsenal no sustituye esa licencia.
