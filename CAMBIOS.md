@@ -5,15 +5,15 @@
 ### Reported by players
 Thank you for playing and telling us!
 
-- Refineries sat on the ground of another shore (with a V2.0H or V2.0J copy). Your copy is imported again the first time you open this version.
-- Near the west and north edges of the map, everything was one cell off: the pointer, the clicks, Control + select, attack orders and the outline of the building you are placing.
-- Buttons did not say their name, how long they take or what they cost. Now they do, iron and fuel included.
-- A unit's numbers ran out of their box and over each other. The boxes now fit what they say.
-- Mines and oil rigs could be attacked. With the H+J rules they are safe, as in those versions; with the D rules they can still be attacked, as in 2.0D.
-- The game kept running behind the end-of-game notebook.
+- Refineries sat on the ground of another shore (with a V2.0H or V2.0J copy). Your copy is imported again the first time you open this version. — **Gontar**, **Shadow Light**
+- Near the west and north edges of the map, everything was one cell off: the pointer, the clicks, Control + select, attack orders and the outline of the building you are placing. — **Gontar**, **Shadow Light**
+- Buttons did not say their name, how long they take or what they cost. Now they do, iron and fuel included. — **Gontar**, **Shadow Light**
+- A unit's numbers ran out of their box and over each other. The boxes now fit what they say. — **Gontar**
+- Mines and oil rigs could be attacked. With the H+J rules they are safe, as in those versions; with the D rules they can still be attacked, as in 2.0D. — **Gontar**
+- The game kept running behind the end-of-game notebook. — **Gontar**
 - Requested: the cheats of ARSENAL — Taste of Power (below).
 
-**Still open:** a shipyard that got built by itself, once. If it happens to you, please [report it](../../issues).
+**Still open:** a shipyard that got built by itself, once. If it happens to you, please [report it](https://github.com/unjordi/OpenArsenal/issues).
 
 ### New
 - The cheats of ARSENAL — Taste of Power (CRESUS, MAGGY, KOWEIT, EUREKA, SPOUTNIK, BLACKOUT and the rest), off by default: tick Cheats in Options → Rules and type the word while playing. A game with cheats does not change your career, reputation or records, and does not move a campaign forward.
@@ -54,15 +54,15 @@ Thank you for playing and telling us!
 ### *Lo que reportaron los jugadores*
 *¡Gracias por jugarlo y contarnos!*
 
-- *Las refinerías salían con el piso de otra orilla (con una copia V2.0H o V2.0J). Tu copia se vuelve a importar la primera vez que abras esta versión.*
-- *Cerca de las orillas oeste y norte del mapa, todo caía una casilla corrido: el puntero, los clics, Control + selección, las órdenes de atacar y la silueta del edificio que colocas.*
-- *Los botones no decían su nombre, lo que tardan ni lo que cuestan. Ya lo dicen, con hierro y combustible.*
-- *Los datos de una unidad se salían de su cuadro y se encimaban. Ahora los recuadros miden lo que dicen.*
-- *Se podían atacar las minas y las plataformas petroleras. Con las reglas H+J ya no, como en esas versiones; con las reglas D se puede, como en la 2.0D.*
-- *La partida seguía corriendo detrás del cuaderno del final.*
+- *Las refinerías salían con el piso de otra orilla (con una copia V2.0H o V2.0J). Tu copia se vuelve a importar la primera vez que abras esta versión.* — **Gontar**, **Shadow Light**
+- *Cerca de las orillas oeste y norte del mapa, todo caía una casilla corrido: el puntero, los clics, Control + selección, las órdenes de atacar y la silueta del edificio que colocas.* — **Gontar**, **Shadow Light**
+- *Los botones no decían su nombre, lo que tardan ni lo que cuestan. Ya lo dicen, con hierro y combustible.* — **Gontar**, **Shadow Light**
+- *Los datos de una unidad se salían de su cuadro y se encimaban. Ahora los recuadros miden lo que dicen.* — **Gontar**
+- *Se podían atacar las minas y las plataformas petroleras. Con las reglas H+J ya no, como en esas versiones; con las reglas D se puede, como en la 2.0D.* — **Gontar**
+- *La partida seguía corriendo detrás del cuaderno del final.* — **Gontar**
 - *A petición: los trucos de ARSENAL — Taste of Power (abajo).*
 
-***Sigue abierto:** un astillero que se construyó solo, una vez. Si te pasa, [cuéntanos](../../issues), por favor.*
+***Sigue abierto:** un astillero que se construyó solo, una vez. Si te pasa, [cuéntanos](https://github.com/unjordi/OpenArsenal/issues), por favor.*
 
 ### *Nuevo*
 - *Los trucos de ARSENAL — Taste of Power (CRESUS, MAGGY, KOWEIT, EUREKA, SPOUTNIK, BLACKOUT y los demás), apagados de fábrica: marca Cheats en Options → Rules y teclea la palabra jugando. Una partida con trucos no cambia tu carrera, tu reputación ni tus récords, y no avanza una campaña.*
