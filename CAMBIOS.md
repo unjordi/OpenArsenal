@@ -16,7 +16,7 @@ Thank you for playing and telling us!
 **Still open:** a shipyard that got built by itself, once. If it happens to you, please [report it](https://github.com/unjordi/OpenArsenal/issues).
 
 ### New
-- The cheats of ARSENAL — Taste of Power (CRESUS, MAGGY, KOWEIT, EUREKA, SPOUTNIK, BLACKOUT and the rest), off by default: tick Cheats in Options → Rules and type the word while playing. A game with cheats does not change your career, reputation or records, and does not move a campaign forward.
+- The cheats of ARSENAL — Taste of Power (BULLIT, CYBORG, SUCKER and 15 more), off by default: tick Cheats in Options → Rules and type the word while playing. A game with cheats does not change your career, reputation or records, and does not move a campaign forward.
 - Windows: if the original ARSENAL is installed, the installer finds your copy and profiles by itself. A checkbox also fixes the original's full screen, which can freeze on Windows 11; uninstalling OpenArsenal removes it.
 - The maps you downloaded from the original's map server come along with your copy, in Solo Game.
 - "HUD 1.5x" in Display Options, which now only shows the sizes that fit your screen.
@@ -65,7 +65,7 @@ Thank you for playing and telling us!
 ***Sigue abierto:** un astillero que se construyó solo, una vez. Si te pasa, [cuéntanos](https://github.com/unjordi/OpenArsenal/issues), por favor.*
 
 ### *Nuevo*
-- *Los trucos de ARSENAL — Taste of Power (CRESUS, MAGGY, KOWEIT, EUREKA, SPOUTNIK, BLACKOUT y los demás), apagados de fábrica: marca Cheats en Options → Rules y teclea la palabra jugando. Una partida con trucos no cambia tu carrera, tu reputación ni tus récords, y no avanza una campaña.*
+- *Los trucos de ARSENAL — Taste of Power (BULLIT, CYBORG, SUCKER y 15 más), apagados de fábrica: marca Cheats en Options → Rules y teclea la palabra jugando. Una partida con trucos no cambia tu carrera, tu reputación ni tus récords, y no avanza una campaña.*
 - *Windows: si el ARSENAL original está instalado, el instalador halla solo tu copia y tus perfiles. Una casilla arregla además la pantalla completa del original, que puede congelarse en Windows 11; al desinstalar OpenArsenal se quita.*
 - *Los mapas que bajaste del servidor del original llegan con tu copia, en Solo Game.*
 - *"HUD 1.5x" en Display Options, que ya solo enseña los tamaños que caben en tu pantalla.*
