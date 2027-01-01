@@ -49,6 +49,7 @@ And with that same copy, OpenArsenal gives you:
 
 - **Windows, Mac and Linux.**
 - **Any window size:** the game adapts its resolution to it, with several zoom levels for the HUD.
+- **Always in full color:** the old 8, 16, 24 and 32-bit color modes are gone, so there is nothing to pick.
 - **Deep View,** the map in perspective, also with a 2.0D copy, where it was turned off.
 - **Boxes that fit their text:** long names and big guns no longer run over each other, and resting the mouse on a button tells you everything it costs.
 - **French and German that fit:** the game's drawers widen when a label needs it.
@@ -171,6 +172,7 @@ Y con esa misma copia, OpenArsenal te da:
 
 - **Windows, Mac y Linux.**
 - **Cualquier tamaño de ventana:** el juego ajusta su resolución, con varios tamaños de HUD.
+- **Siempre a todo color:** ya no están los viejos modos de 8, 16, 24 y 32 bits, así que no hay nada que elegir.
 - **Deep View,** el mapa en perspectiva, también con la copia 2.0D, donde venía apagado.
 - **Recuadros a la medida de su texto:** los nombres largos y las armas ya no se enciman, y al dejar el ratón sobre un botón te dice todo lo que cuesta.
 - **Francés y alemán sin textos desbordados:** los cajones del juego se ensanchan cuando un rótulo lo necesita.
