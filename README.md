@@ -137,6 +137,7 @@ Voices, translations and acknowledgements are in the game's own credits, which O
 
 **OpenArsenal.** Made by [unjordi](https://github.com/unjordi), with:
 
+- **Arsenal Master**, who builds it alongside
 - [Godot Engine](https://godotengine.org), by Juan Linietsky, Ariel Manzur and contributors ([MIT](https://godotengine.org/license))
 - [.NET](https://dotnet.microsoft.com), by the .NET Foundation and contributors ([MIT](https://github.com/dotnet/runtime/blob/main/LICENSE.TXT))
 - [NSIS](https://nsis.sourceforge.io), for the Windows installer and [AppImage](https://appimage.org), for the Linux one
@@ -269,6 +270,7 @@ Las voces, las traducciones y los agradecimientos están en los créditos del pr
 
 **OpenArsenal.** Lo hace [unjordi](https://github.com/unjordi), con:
 
+- **Arsenal Master**, con quien lo construye
 - [Godot Engine](https://godotengine.org), de Juan Linietsky, Ariel Manzur y sus colaboradores ([MIT](https://godotengine.org/license))
 - [.NET](https://dotnet.microsoft.com), de la .NET Foundation y sus colaboradores ([MIT](https://github.com/dotnet/runtime/blob/main/LICENSE.TXT))
 - [NSIS](https://nsis.sourceforge.io), para el instalador de Windows y [AppImage](https://appimage.org), para el de Linux
