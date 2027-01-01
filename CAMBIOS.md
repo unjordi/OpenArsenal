@@ -1,5 +1,103 @@
 # Changes · Cambios
 
+## 0.2.4
+
+### Reported by players
+Thank you for playing and telling us!
+
+- Refineries sat on the ground of another shore (with a V2.0H or V2.0J copy). Your copy is imported again the first time you open this version. — **Gontar**, **Shadow Light**
+- Near the west and north edges of the map, everything was one cell off: the pointer, the clicks, Control + select, attack orders and the outline of the building you are placing. — **Gontar**, **Shadow Light**
+- Buttons did not say their name, how long they take or what they cost. Now they do, iron and fuel included. — **Gontar**, **Shadow Light**
+- A unit's numbers ran out of their box and over each other. The boxes now fit what they say. — **Gontar**
+- Mines and oil rigs could be attacked. With the H+J rules they are safe, as in those versions; with the D rules they can still be attacked, as in 2.0D. — **Gontar**
+- The game kept running behind the end-of-game notebook. — **Gontar**
+- Requested: the cheats of ARSENAL — Taste of Power (below).
+
+**Still open:** a shipyard that got built by itself, once. If it happens to you, please [report it](https://github.com/unjordi/OpenArsenal/issues).
+
+### New
+- The cheats of ARSENAL — Taste of Power (BULLIT, CYBORG, SUCKER and 15 more), off by default: tick Cheats in Options → Rules and type the word while playing. A game with cheats does not change your career, reputation or records, and does not move a campaign forward.
+- Windows: if the original ARSENAL is installed, the installer finds your copy and profiles by itself. A checkbox also fixes the original's full screen, which can freeze on Windows 11; uninstalling OpenArsenal removes it.
+- The maps you downloaded from the original's map server come along with your copy, in Solo Game.
+- "HUD 1.5x" in Display Options, which now only shows the sizes that fit your screen.
+- The clock's line has everything the original shows: X for the coordinates, F for the frames per second, S for your score.
+- Options → Uninstall, also in Windows.
+- Solo Game: each "Computer Players" button shows the number of its camp, starting at 1.
+
+### Fixed in the game
+- The clock ran 4% fast, which also shortened time limits and the waits in diplomacy.
+- It uses much less memory, and no longer grows for as long as you play.
+- With the mouse moving, a click landed where the pointer was going and not where it was.
+- Double-clicking a building in the bulldozer's menu built it right under the pointer.
+- A new player with the same name as a profile you brought from another computer could write over it.
+- The keys you typed to name a saved game were played when you went back.
+- In a generated map, refineries and shipyards went on other shores than in the original.
+- The music of Solo Game stopped after Generate Random Game.
+- Menus moved at a different pace on each monitor, and some screens did not follow the window's size.
+- French and German: the clock, the alliances and the dates were in English, and some labels did not fit.
+
+### Fixed in the editor
+- MAKE GAME and Save always used the same file: your second map replaced the first without asking.
+- NEW, LOAD and SAVE could not be clicked; the arrows, Escape and F1 did nothing.
+- Control + K removed nothing, Control + a number doubled buildings, and a deleted unit stayed selected.
+- Sinking a shipyard's or refinery's shore left the terrain half done. The brush no longer touches it, and stops when you release the button.
+- Water and explosions ran almost twice as fast.
+- "New Landscape" and "Make Camps" closed by themselves, and the song finder opened under a panel.
+- A picture with an odd width came out slanted, and one that could not be used said nothing.
+
+### Installing
+- Linux: a player profile ending in .APF did not show up.
+- A damaged CD image left hundreds of MB behind, and reinstalling did not bring back the editor's pictures.
+
+---
+
+### *Lo que reportaron los jugadores*
+*¡Gracias por jugarlo y contarnos!*
+
+- *Las refinerías salían con el piso de otra orilla (con una copia V2.0H o V2.0J). Tu copia se vuelve a importar la primera vez que abras esta versión.* — **Gontar**, **Shadow Light**
+- *Cerca de las orillas oeste y norte del mapa, todo caía una casilla corrido: el puntero, los clics, Control + selección, las órdenes de atacar y la silueta del edificio que colocas.* — **Gontar**, **Shadow Light**
+- *Los botones no decían su nombre, lo que tardan ni lo que cuestan. Ya lo dicen, con hierro y combustible.* — **Gontar**, **Shadow Light**
+- *Los datos de una unidad se salían de su cuadro y se encimaban. Ahora los recuadros miden lo que dicen.* — **Gontar**
+- *Se podían atacar las minas y las plataformas petroleras. Con las reglas H+J ya no, como en esas versiones; con las reglas D se puede, como en la 2.0D.* — **Gontar**
+- *La partida seguía corriendo detrás del cuaderno del final.* — **Gontar**
+- *A petición: los trucos de ARSENAL — Taste of Power (abajo).*
+
+***Sigue abierto:** un astillero que se construyó solo, una vez. Si te pasa, [cuéntanos](https://github.com/unjordi/OpenArsenal/issues), por favor.*
+
+### *Nuevo*
+- *Los trucos de ARSENAL — Taste of Power (BULLIT, CYBORG, SUCKER y 15 más), apagados de fábrica: marca Cheats en Options → Rules y teclea la palabra jugando. Una partida con trucos no cambia tu carrera, tu reputación ni tus récords, y no avanza una campaña.*
+- *Windows: si el ARSENAL original está instalado, el instalador halla solo tu copia y tus perfiles. Una casilla arregla además la pantalla completa del original, que puede congelarse en Windows 11; al desinstalar OpenArsenal se quita.*
+- *Los mapas que bajaste del servidor del original llegan con tu copia, en Solo Game.*
+- *"HUD 1.5x" en Display Options, que ya solo enseña los tamaños que caben en tu pantalla.*
+- *La línea del reloj enseña todo lo del original: X, las coordenadas; F, los cuadros por segundo; S, tus puntos.*
+- *Options → Uninstall, también en Windows.*
+- *Solo Game: cada botón de "Computer Players" lleva el número de su campamento, desde 1.*
+
+### *Arreglado en el juego*
+- *El reloj iba 4 % rápido, y eso también acortaba los límites de tiempo y las esperas de la diplomacia.*
+- *Usa mucha menos memoria, y ya no crece mientras juegas.*
+- *Con el ratón en movimiento, el clic caía donde el puntero iba y no donde estaba.*
+- *El doble clic en un edificio, en el menú del bulldozer, lo construía debajo del puntero.*
+- *Un jugador nuevo con el mismo nombre que un perfil traído de otra computadora podía escribirse encima de él.*
+- *Las teclas con que le ponías nombre a una partida se jugaban al volver.*
+- *En un mapa generado, las refinerías y los astilleros iban en otras orillas que en el original.*
+- *La música de Solo Game se apagaba tras Generate Random Game.*
+- *Los menús se movían a otro ritmo en cada monitor, y algunas pantallas no seguían el tamaño de la ventana.*
+- *Francés y alemán: el reloj, las alianzas y las fechas salían en inglés, y algunos rótulos no cabían.*
+
+### *Arreglado en el editor*
+- *MAKE GAME y Save usaban siempre el mismo archivo: tu segundo mapa reemplazaba al primero sin preguntar.*
+- *NEW, LOAD y SAVE no se podían pulsar; las flechas, Escape y F1 no hacían nada.*
+- *Control + K no quitaba nada, Control + un número duplicaba edificios, y la unidad borrada seguía elegida.*
+- *Hundir la orilla de un astillero o de una refinería dejaba el terreno a medias. El pincel ya no la toca, y se detiene al soltar el botón.*
+- *El agua y las explosiones iban casi al doble de rápido.*
+- *"New Landscape" y "Make Camps" se cerraban solas, y el buscador de canciones se abría debajo de un panel.*
+- *Una imagen de ancho impar salía torcida, y la que no servía no decía nada.*
+
+### *Instalación*
+- *Linux: no aparecía un perfil de jugador terminado en .APF.*
+- *Una imagen dañada del CD dejaba cientos de MB, y al reinstalar no volvían las imágenes del editor.*
+
 ## 0.2.3
 Test version, to play and to find what does not behave like the original. You need your `arsenal2.adf` (V2.0D, V2.0H or V2.0J).
 
