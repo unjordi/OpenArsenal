@@ -2,7 +2,7 @@
 
 ## 0.2.4
 
-The cheats from Arsenal 1, buttons that tell you what they cost, a fix for the original's full screen on Windows 11, and everything you reported. Thank you!
+The cheats from Arsenal 1, buttons that tell you what they cost, a fix for the full screen of the original on Windows 11, and everything you reported. Thank you!
 
 ### Reported by players
 
