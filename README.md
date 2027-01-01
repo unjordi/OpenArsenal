@@ -46,21 +46,28 @@ OpenArsenal doesn't replace it. It even helps with it:
 - **It fixes its full screen on Windows 11,** where it can freeze: tick that box in our Windows installer.
 - **A tip for Windows 11:** install the original in your user folder, not in Program Files. There it loses its activation without telling you.
 
-And with that same copy, OpenArsenal gives you:
+OpenArsenal's main features:
 
-- **Windows, Mac and Linux.**
-- **Any window size:** the game adapts its resolution to it, with several zoom levels for the HUD.
-- **Always in full color:** the old 8, 16, 24 and 32-bit color modes are gone, so there is nothing to pick.
-- **Deep View,** the map in perspective, also with a 2.0D copy, where it was turned off.
-- **Boxes that fit their text:** long names and big guns no longer run over each other, and resting the mouse on a button tells you everything it costs.
-- **French and German that fit:** the game's drawers widen when a label needs it.
-- **Your own music** in the jukebox, from any folder, plus the first ARSENAL's if you have its CD.
-- **Saved games you can share:** each one is a file. Drop it in the folder and it shows up in Load Game, as many as you like.
-- **What you already had:** your profiles and the maps you downloaded come along with your copy.
-- **An Options page in the main menu,** which the original doesn't have: rules (those of version D, or those of H and J), the cheats of the first ARSENAL if you want them, your music, your player and the uninstaller.
-- **Faster menus,** one-click updates, and an uninstall that leaves your things in a folder on the Desktop.
+- Runs on Windows, Mac and Linux
+- A new Options page on the main menu
+- Lets you play with the D or H+J rules
+- Has the cheats from Arsenal 1
+- Any window size, with adaptable resolution
+- Several zoom levels for the in-game HUD
+- Always in full color: no more color modes to pick
+- Plays your own music in the jukebox, from any folder
+- Buttons tell you everything they cost ([release notes](https://github.com/unjordi/OpenArsenal/releases/latest))
+- Boxes adjust to fit their text ([release notes](https://github.com/unjordi/OpenArsenal/releases/latest))
+- Saved games are just files, so you can share them
+- Imports your profiles and the add-on maps you downloaded
+- One-click updates
+- Much faster menus
 
-**Next:** multiplayer, with a new server. Later on, renewed graphics, faithful to the original style without reusing its art.
+Next on the list:
+
+- A new multiplayer backend
+- Custom ruleset in plain text for a tweaked experience. Explore all possible realities!
+- Later on, renewed graphics that stay faithful to the original style without reusing its assets
 
 ### Install
 
@@ -171,21 +178,28 @@ OpenArsenal no lo reemplaza. Hasta le ayuda:
 - **Le arregla la pantalla completa en Windows 11,** donde puede congelarse: marca esa casilla en nuestro instalador de Windows.
 - **Un consejo para Windows 11:** instala el original en tu carpeta de usuario, no en Archivos de programa. Ahí se le borra la activación sin avisar.
 
-Y con esa misma copia, OpenArsenal te da:
+Lo principal de OpenArsenal:
 
-- **Windows, Mac y Linux.**
-- **Cualquier tamaño de ventana:** el juego ajusta su resolución, con varios tamaños de HUD.
-- **Siempre a todo color:** ya no están los viejos modos de 8, 16, 24 y 32 bits, así que no hay nada que elegir.
-- **Deep View,** el mapa en perspectiva, también con la copia 2.0D, donde venía apagado.
-- **Recuadros a la medida de su texto:** los nombres largos y las armas ya no se enciman, y al dejar el ratón sobre un botón te dice todo lo que cuesta.
-- **Francés y alemán sin textos desbordados:** los cajones del juego se ensanchan cuando un rótulo lo necesita.
-- **Tu propia música** en la rocola, desde la carpeta que quieras, y la del primer ARSENAL si tienes su CD.
-- **Partidas que puedes compartir:** cada una es un archivo. Lo pones en la carpeta y aparece en Load Game, sin límite de cuántas.
-- **Lo que ya tenías:** tus perfiles y los mapas que bajaste llegan con tu copia.
-- **Una sección de opciones en el menú principal,** que el original no tiene: las reglas (las de la versión D, o las de la H y la J), los trucos del primer ARSENAL si los quieres, tu música, tu jugador y el desinstalador.
-- **Menús más rápidos,** actualizaciones con un clic, y una desinstalación que te deja lo tuyo en una carpeta del Escritorio.
+- Corre en Windows, Mac y Linux
+- Una página de opciones nueva en el menú principal
+- Puedes jugar con las reglas D o H+J
+- Trae los trucos del Arsenal 1
+- Ventana de cualquier tamaño, con resolución adaptable
+- Varios niveles de zoom para el HUD de la partida
+- Siempre a todo color: ya no hay modos de color que elegir
+- La rocola toca tu propia música, de cualquier carpeta
+- Los botones te dicen todo lo que cuestan ([notas de la versión](https://github.com/unjordi/OpenArsenal/releases/latest))
+- Los recuadros se ajustan a su texto ([notas de la versión](https://github.com/unjordi/OpenArsenal/releases/latest))
+- Las partidas guardadas son archivos sueltos: las puedes compartir
+- Importa tus perfiles y los mapas add-on que bajaste
+- Se actualiza con un clic
+- Menús mucho más rápidos
 
-**Lo que sigue:** multijugador, con un servidor nuevo. Más adelante, gráficos renovados, fieles al estilo del original sin usar los suyos.
+Lo que sigue:
+
+- Un servidor nuevo para multijugador
+- Reglas propias en texto plano, para jugar a tu modo. ¡Explora todas las realidades posibles!
+- Más adelante, gráficos renovados, fieles al estilo original y sin reusar los suyos
 
 ### Instalar
 
