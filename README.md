@@ -49,7 +49,7 @@ And with that same copy, OpenArsenal gives you:
 
 - **Windows, Mac and Linux.**
 - **Any window size:** the game adapts its resolution to it, with several zoom levels for the HUD.
-- **Deep View,** the map in perspective, one click away in Display Options.
+- **Deep View,** the map in perspective, also with a 2.0D copy, where it was turned off.
 - **Boxes that fit their text:** long names and big guns no longer run over each other, and resting the mouse on a button tells you everything it costs.
 - **French and German that fit:** the game's drawers widen when a label needs it.
 - **Your own music** in the jukebox, from any folder, plus the first ARSENAL's if you have its CD.
@@ -171,7 +171,7 @@ Y con esa misma copia, OpenArsenal te da:
 
 - **Windows, Mac y Linux.**
 - **Cualquier tamaño de ventana:** el juego ajusta su resolución, con varios tamaños de HUD.
-- **Deep View,** el mapa en perspectiva, con un clic en Display Options.
+- **Deep View,** el mapa en perspectiva, también con la copia 2.0D, donde venía apagado.
 - **Recuadros a la medida de su texto:** los nombres largos y las armas ya no se enciman, y al dejar el ratón sobre un botón te dice todo lo que cuesta.
 - **Francés y alemán sin textos desbordados:** los cajones del juego se ensanchan cuando un rótulo lo necesita.
 - **Tu propia música** en la rocola, desde la carpeta que quieras, y la del primer ARSENAL si tienes su CD.
