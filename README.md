@@ -67,6 +67,7 @@ Next on the list:
 
 - A new multiplayer backend
 - Custom ruleset in plain text for a tweaked experience. Explore all possible realities!
+- The whole game in Spanish
 - Later on, renewed graphics that stay faithful to the original style without reusing its assets
 
 ### Install
@@ -200,6 +201,7 @@ Lo que sigue:
 
 - Un servidor nuevo para multijugador
 - Reglas propias en texto plano, para jugar a tu modo. ¡Explora todas las realidades posibles!
+- El juego completo en español
 - Más adelante, gráficos renovados, fieles al estilo original y sin reusar los suyos
 
 ### Instalar
