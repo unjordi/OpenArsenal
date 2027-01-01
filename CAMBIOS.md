@@ -2,8 +2,9 @@
 
 ## 0.2.4
 
+The cheats from Arsenal 1, buttons that tell you what they cost, a fix for the original's full screen on Windows 11, and everything you reported. Thank you!
+
 ### Reported by players
-Thank you for playing and telling us!
 
 - Refineries sat on the ground of another shore (with a V2.0H or V2.0J copy). Your copy is imported again the first time you open this version. — **Gontar**, **Shadow Light**
 - Near the west and north edges of the map, everything was one cell off: the pointer, the clicks, Control + select, attack orders and the outline of the building you are placing. — **Gontar**, **Shadow Light**
@@ -51,8 +52,9 @@ Thank you for playing and telling us!
 
 ---
 
+*Los trucos del Arsenal 1, botones que te dicen lo que cuestan, un arreglo para la pantalla completa del original en Windows 11 y todo lo que reportaron. ¡Gracias!*
+
 ### *Lo que reportaron los jugadores*
-*¡Gracias por jugarlo y contarnos!*
 
 - *Las refinerías salían con el piso de otra orilla (con una copia V2.0H o V2.0J). Tu copia se vuelve a importar la primera vez que abras esta versión.* — **Gontar**, **Shadow Light**
 - *Cerca de las orillas oeste y norte del mapa, todo caía una casilla corrido: el puntero, los clics, Control + selección, las órdenes de atacar y la silueta del edificio que colocas.* — **Gontar**, **Shadow Light**
