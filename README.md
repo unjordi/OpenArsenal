@@ -28,15 +28,33 @@ Windows · macOS · Linux
 - **Working:** single player, campaigns, scenario generator and editor.
 - **Next:** multiplayer.
 
-[What you need](#what-you-need) · [Install](#install) · [Update and uninstall](#update-and-uninstall) · [Report a bug](#report-a-bug) · [Credits](#credits) · [License](#license)
+[What you need](#what-you-need) · [Already have the original?](#already-have-the-original) · [Install](#install) · [Update and uninstall](#update-and-uninstall) · [Report a bug](#report-a-bug) · [Credits](#credits) · [License](#license)
 
 ### What you need
 
 **Your own copy of ARSENAL — Extended Power**, version 2.0D, 2.0H or 2.0J. OpenArsenal ships none of the game's graphics, sounds, maps or texts: it reads them from the `arsenal2.adf` file in the folder where you installed the original.
 
 - **The demo is not enough:** its `arsenal2.adf` lacks the graphics and maps of the full game.
-- **Don't have it?** It is sold at [tacticalsoft.com](http://www.tacticalsoft.com/arsenal2/purchase/e_purchase.html). If you like it, buy it: that supports its author. On Windows 11, install it in your user folder and not in Program Files, where it loses its activation without telling you. Its full screen can freeze there; the Windows installer of OpenArsenal can fix that too. With that same copy, OpenArsenal takes it to Mac and Linux too.
+- **Don't have it?** It is sold at [tacticalsoft.com](http://www.tacticalsoft.com/arsenal2/purchase/e_purchase.html). If you like it, buy it: that supports its author. Then come back here to play it. 😉
 - **Respect its license:** it covers a single computer, the one you registered with Tactical Soft. Use OpenArsenal only on that one. To change computers, register the new one with Tactical Soft and delete the copy from the old one. OpenArsenal does not replace that license.
+
+### Already have the original?
+
+OpenArsenal doesn't replace it. It even helps with it:
+
+- **It fixes its full screen on Windows 11,** where it can freeze: tick that box in our Windows installer.
+- **A tip for Windows 11:** install the original in your user folder, not in Program Files. There it loses its activation without telling you.
+
+And with that same copy, OpenArsenal gives you:
+
+- **Windows, Mac and Linux.**
+- **Any window size:** the game adapts its resolution to it, with several zoom levels for the HUD.
+- **Your own music** in the jukebox, from any folder.
+- **The rules you prefer:** those of version D, or those of H and J.
+- **The cheats of the first ARSENAL,** if you want them.
+- **Faster menus,** and a game that closes, updates and uninstalls like any other today.
+
+**Next:** multiplayer, with a new server. Later on, renewed graphics, faithful to the original style without reusing its art.
 
 ### Install
 
@@ -127,15 +145,33 @@ OpenArsenal is an unofficial, free, non-profit fan project. It is not affiliated
 - **Ya funciona:** partida de un jugador, campañas, generador de escenarios y editor.
 - **Sigue:** el multijugador.
 
-[Lo que necesitas](#lo-que-necesitas) · [Instalar](#instalar) · [Actualizar y desinstalar](#actualizar-y-desinstalar) · [Reportar un bug](#reportar-un-bug) · [Créditos](#créditos) · [Licencia](#licencia)
+[Lo que necesitas](#lo-que-necesitas) · [¿Ya tienes el original?](#ya-tienes-el-original) · [Instalar](#instalar) · [Actualizar y desinstalar](#actualizar-y-desinstalar) · [Reportar un bug](#reportar-un-bug) · [Créditos](#créditos) · [Licencia](#licencia)
 
 ### Lo que necesitas
 
 **Tu propia copia de ARSENAL — Extended Power**, versión 2.0D, 2.0H o 2.0J. OpenArsenal no trae gráficos, sonidos, mapas ni textos del juego: los lee del archivo `arsenal2.adf`, que está en la carpeta donde instalaste el original.
 
 - **La demo no basta:** su `arsenal2.adf` viene sin los gráficos ni los mapas del juego completo.
-- **¿No lo tienes?** Se compra en [tacticalsoft.com](http://www.tacticalsoft.com/arsenal2/purchase/e_purchase.html). Si te gusta, cómpralo: así apoyas a su autor. En Windows 11 instálalo en tu carpeta de usuario y no en Archivos de programa, porque ahí se le borra la activación sin avisar. Su pantalla completa puede congelarse en Windows 11; el instalador de OpenArsenal para Windows también puede arreglarlo. Con esa misma copia, OpenArsenal lo lleva también a Mac y Linux.
+- **¿No lo tienes?** Se compra en [tacticalsoft.com](http://www.tacticalsoft.com/arsenal2/purchase/e_purchase.html). Si te gusta, cómpralo: así apoyas a su autor. Y luego regresa por OpenArsenal para jugarlo. 😉
 - **Respeta su licencia:** es para una sola computadora, la que registraste con Tactical Soft. Usa OpenArsenal solo en esa. Para cambiar de computadora, registra la nueva con Tactical Soft y borra la copia de la anterior. OpenArsenal no sustituye esa licencia.
+
+### ¿Ya tienes el original?
+
+OpenArsenal no lo reemplaza. Hasta le ayuda:
+
+- **Le arregla la pantalla completa en Windows 11,** donde puede congelarse: marca esa casilla en nuestro instalador de Windows.
+- **Un consejo para Windows 11:** instala el original en tu carpeta de usuario, no en Archivos de programa. Ahí se le borra la activación sin avisar.
+
+Y con esa misma copia, OpenArsenal te da:
+
+- **Windows, Mac y Linux.**
+- **Cualquier tamaño de ventana:** el juego ajusta su resolución, con varios tamaños de HUD.
+- **Tu propia música** en la rocola, desde la carpeta que quieras.
+- **Las reglas que prefieras:** las de la versión D, o las de la H y la J.
+- **Los trucos del primer ARSENAL,** si los quieres.
+- **Menús más rápidos,** y un juego que se cierra, se actualiza y se desinstala como cualquiera de hoy.
+
+**Lo que sigue:** multijugador, con un servidor nuevo. Más adelante, gráficos renovados, fieles al estilo del original sin usar los suyos.
 
 ### Instalar
 
