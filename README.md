@@ -126,6 +126,8 @@ OpenArsenal 0.2.3 shows up in the game as `v2.2.3D`, `v2.2.3H` or `v2.2.3J`: it 
 
 Voices, translations and acknowledgements are in the game's own credits, which OpenArsenal shows in full from your copy: choose EXIT in the main menu.
 
+**All rights to the original game,** its name, graphics, sounds, music, maps and texts, belong to Tactical Soft Inc. and their respective authors. OpenArsenal claims none of them. If you enjoy the game, [buy it](http://www.tacticalsoft.com/arsenal2/purchase/e_purchase.html) and support them.
+
 **OpenArsenal.** Made by [unjordi](https://github.com/unjordi), with:
 
 - [Godot Engine](https://godotengine.org), by Juan Linietsky, Ariel Manzur and contributors ([MIT](https://godotengine.org/license))
@@ -248,6 +250,8 @@ La versión 0.2.3 de OpenArsenal se ve dentro del juego como `v2.2.3D`, `v2.2.3H
 | Grabación de voces y efectos | **Éric Mathiault** |
 
 Las voces, las traducciones y los agradecimientos están en los créditos del propio juego, que OpenArsenal muestra completos desde tu copia: elige EXIT en el menú principal.
+
+**Todos los derechos del juego original,** su nombre, gráficos, sonidos, música, mapas y textos, son de Tactical Soft Inc. y de sus respectivos autores. OpenArsenal no reclama ninguno. Si te gusta el juego, [cómpralo](http://www.tacticalsoft.com/arsenal2/purchase/e_purchase.html) y apóyalos.
 
 **OpenArsenal.** Lo hace [unjordi](https://github.com/unjordi), con:
 
