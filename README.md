@@ -49,12 +49,15 @@ And with that same copy, OpenArsenal gives you:
 
 - **Windows, Mac and Linux.**
 - **Any window size:** the game adapts its resolution to it, with several zoom levels for the HUD.
+- **Deep View,** the map in perspective, one click away in Display Options.
 - **Boxes that fit their text:** long names and big guns no longer run over each other, and resting the mouse on a button tells you everything it costs.
 - **French and German that fit:** the game's drawers widen when a label needs it.
-- **Your own music** in the jukebox, from any folder.
+- **Your own music** in the jukebox, from any folder, plus the first ARSENAL's if you have its CD.
+- **Saved games you can share:** each one is a file. Drop it in the folder and it shows up in Load Game, as many as you like.
+- **What you already had:** your profiles and the maps you downloaded come along with your copy.
 - **The rules you prefer:** those of version D, or those of H and J.
 - **The cheats of the first ARSENAL,** if you want them.
-- **Faster menus,** and a game that closes, updates and uninstalls like any other today.
+- **Faster menus,** one-click updates, and an uninstall that leaves your things in a folder on the Desktop.
 
 **Next:** multiplayer, with a new server. Later on, renewed graphics, faithful to the original style without reusing its art.
 
@@ -168,12 +171,15 @@ Y con esa misma copia, OpenArsenal te da:
 
 - **Windows, Mac y Linux.**
 - **Cualquier tamaño de ventana:** el juego ajusta su resolución, con varios tamaños de HUD.
+- **Deep View,** el mapa en perspectiva, con un clic en Display Options.
 - **Recuadros a la medida de su texto:** los nombres largos y las armas ya no se enciman, y al dejar el ratón sobre un botón te dice todo lo que cuesta.
 - **Francés y alemán sin textos desbordados:** los cajones del juego se ensanchan cuando un rótulo lo necesita.
-- **Tu propia música** en la rocola, desde la carpeta que quieras.
+- **Tu propia música** en la rocola, desde la carpeta que quieras, y la del primer ARSENAL si tienes su CD.
+- **Partidas que puedes compartir:** cada una es un archivo. Lo pones en la carpeta y aparece en Load Game, sin límite de cuántas.
+- **Lo que ya tenías:** tus perfiles y los mapas que bajaste llegan con tu copia.
 - **Las reglas que prefieras:** las de la versión D, o las de la H y la J.
 - **Los trucos del primer ARSENAL,** si los quieres.
-- **Menús más rápidos,** y un juego que se cierra, se actualiza y se desinstala como cualquiera de hoy.
+- **Menús más rápidos,** actualizaciones con un clic, y una desinstalación que te deja lo tuyo en una carpeta del Escritorio.
 
 **Lo que sigue:** multijugador, con un servidor nuevo. Más adelante, gráficos renovados, fieles al estilo del original sin usar los suyos.
 
