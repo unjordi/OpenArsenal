@@ -59,6 +59,7 @@ OpenArsenal's main features:
 - Buttons tell you everything they cost ([release notes](https://github.com/unjordi/OpenArsenal/releases/latest))
 - Boxes adjust to fit their text ([release notes](https://github.com/unjordi/OpenArsenal/releases/latest))
 - Saved games are just files, so you can share them
+- Your player works in both games: same profile file (`.apf`), with your rank, reputation and medals
 - Imports your profiles and the add-on maps you downloaded
 - One-click updates
 - Much faster menus
@@ -86,7 +87,7 @@ The block appears because the installers are not signed.
 
 **The music of ARSENAL — Taste of Power**, if you have its CD: when installing, choose its image too (`.cue` or `.bin`) and its songs show up in the jukebox. It is optional.
 
-**Your profiles from the original** (`.apf`) are brought automatically if they are next to your `arsenal2.adf`; if they are in another folder, tell the installer.
+**Your profiles from the original** (`.apf`) are brought automatically if they are next to your `arsenal2.adf`; if they are in another folder, tell the installer. OpenArsenal works on its own copy and saves it in the original's format: to go back, copy the `.apf` from `perfiles` to the original's folder.
 
 **Your own music** (`.mp3`): in the menu, Options → Music, choose the folder where you already keep it. The game plays it from there: it never copies or deletes it.
 
@@ -193,6 +194,7 @@ Lo principal de OpenArsenal:
 - Los botones te dicen todo lo que cuestan ([notas de la versión](https://github.com/unjordi/OpenArsenal/releases/latest))
 - Los recuadros se ajustan a su texto ([notas de la versión](https://github.com/unjordi/OpenArsenal/releases/latest))
 - Las partidas guardadas son archivos sueltos: las puedes compartir
+- Tu jugador sirve en los dos juegos: el mismo archivo de perfil (`.apf`), con tu rango, reputación y medallas
 - Importa tus perfiles y los mapas add-on que bajaste
 - Se actualiza con un clic
 - Menús mucho más rápidos
@@ -220,7 +222,7 @@ El bloqueo aparece porque los instaladores no están firmados.
 
 **La música de ARSENAL — Taste of Power**, si tienes su CD: al instalar, elige también su imagen (`.cue` o `.bin`) y sus canciones aparecen en la rocola. Es opcional.
 
-**Tus perfiles del original** (`.apf`) se traen solos si están junto a tu `arsenal2.adf`; si los tienes en otra carpeta, dísela al instalador.
+**Tus perfiles del original** (`.apf`) se traen solos si están junto a tu `arsenal2.adf`; si los tienes en otra carpeta, dísela al instalador. OpenArsenal trabaja con su propia copia y la guarda en el formato del original: para regresar, copia el `.apf` de `perfiles` a la carpeta del original.
 
 **Tu propia música** (`.mp3`): en el menú, Options → Music, elige la carpeta donde ya la tienes. El juego la toca desde ahí: no la copia ni la borra.
 
