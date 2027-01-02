@@ -1,5 +1,73 @@
 # Changes · Cambios
 
+## 0.2.5
+
+Everything on the map now moves smoothly, each player keeps their own settings, and your profile works in both OpenArsenal and the original ARSENAL. Free for Windows, Mac and Linux.
+
+### New
+- Settings belong to each player: screen, HUD size, speeds, sound, language, rules and music folder. Switch players and yours are back.
+- Options has four pages: Player, Rules, Display and My OpenArsenal. Each EXIT takes you back one page.
+- Options → Display: full screen, resolution, HUD size and Deep View without starting a game, plus two sliders, for the speed of the menus and of the cursor.
+- Change Player, in Options → Player.
+- With a HUD drawer open, the screen edges no longer scroll the map. Turn it off in Display if you miss it.
+- Your player works in both games: same profile file (`.apf`). On Windows, a checkbox in the installer or in My OpenArsenal makes both games use the original's players folder.
+- My OpenArsenal: open the folder of your files, get a new version after having said no, and Import again, which brings the maps you downloaded with the original and keeps everything of yours. Use it once after this update; from then on, each new version brings them by itself.
+- New keys: F9 and F10 step through the resolutions, F11 switches between full screen and window, F12 changes the HUD size, W shows your power. Esc pauses while it asks whether you quit. The shortcut sheet in the help now lists them all, including S for your score, A for alliances, X for coordinates and F for frames per second.
+
+### Better
+- Units, shots and planes move evenly instead of in jumps, on any monitor.
+- The frame around a selected unit flickers much less as it moves. Options → Display has a slider for how dark its shade is.
+- The sound no longer breaks up when the computer is slow, and each frame asks for a fraction of the memory.
+- Help on a button shows up in 0.2 seconds, and at once when you go from one button to the next.
+- While something is being researched or built, the other buttons still tell you what they are and what they cost.
+
+### Fixed
+- The people in your houses, the end of game notebook and the diplomacy window used another player's color. — **Gontar**
+- With Deep View, the box that shows how far a plane reaches enclosed the wrong ground. — **Gontar**
+- The help said P shows your power, and P pauses. — **Gontar**
+- The help text about refineries was cut short. — **Gontar**
+- Starting a game shrank the picture to a corner while it loaded.
+- Windows, full screen: the taskbar stayed on top, and the game opened in a small window first.
+- Escape on the new version notice counted as "no".
+- Leaving the players screen took you to the first page of the menu.
+- On a small monitor, the game replaced the resolution you had chosen.
+- On a wide screen, the date ran over the title.
+
+---
+
+## Español
+
+*Todo en el mapa se mueve ya con suavidad, cada jugador conserva sus opciones y tu perfil sirve en OpenArsenal y en el ARSENAL original. Gratis para Windows, Mac y Linux.*
+
+### *Nuevo*
+- *Las opciones son de cada jugador: pantalla, tamaño del HUD, velocidades, sonido, idioma, reglas y carpeta de música. Cambias de jugador y vuelven las tuyas.*
+- *Options tiene cuatro páginas: Player, Rules, Display y My OpenArsenal. Cada EXIT te regresa una página.*
+- *Options → Display: pantalla completa, resolución, tamaño del HUD y Deep View sin empezar una partida, y dos deslizadores, para la velocidad de los menús y la del cursor.*
+- *Change Player, en Options → Player.*
+- *Con un cajón del HUD abierto, los bordes de la pantalla ya no mueven el mapa. Si lo extrañas, se apaga en Display.*
+- *Tu jugador sirve en los dos juegos: el mismo archivo de perfil (`.apf`). En Windows, una casilla del instalador o de My OpenArsenal hace que los dos usen la carpeta de jugadores del original.*
+- *My OpenArsenal: abrir la carpeta de tus archivos, pedir la versión nueva después de haber dicho que no, e Import again, que trae los mapas que bajaste con el original y conserva todo lo tuyo. Úsalo una vez después de esta actualización; de ahí en adelante cada versión nueva los trae sola.*
+- *Teclas nuevas: F9 y F10 recorren las resoluciones, F11 cambia entre pantalla completa y ventana, F12 cambia el tamaño del HUD y W enseña tu poder. Esc pausa mientras te pregunta si sales. La hoja de atajos de la ayuda ya las trae todas, con la S de tus puntos, la A de las alianzas, la X de las coordenadas y la F de los cuadros por segundo.*
+
+### *Mejor*
+- *Las unidades, los disparos y los aviones avanzan parejo en vez de a brincos, en cualquier monitor.*
+- *El marco de una unidad elegida titila mucho menos al avanzar. En Options → Display, un deslizador dice qué tan oscura va su sombra.*
+- *El sonido ya no se corta si la computadora es lenta, y cada cuadro pide una fracción de la memoria.*
+- *La ayuda de un botón sale en 0.2 segundos, y al instante si pasas de un botón a otro.*
+- *Mientras algo se investiga o se fabrica, los demás botones te siguen diciendo qué son y cuánto cuestan.*
+
+### *Corregido*
+- *Los habitantes de tus casas, el cuaderno del final y la ventana de diplomacia salían con el color de otro jugador.* — **Gontar**
+- *Con Deep View, el cuadro que dice hasta dónde llega un avión encerraba el terreno equivocado.* — **Gontar**
+- *La ayuda decía que P enseña tu poder, y P pone la pausa.* — **Gontar**
+- *El texto de la ayuda sobre las refinerías salía cortado.* — **Gontar**
+- *Al empezar una partida, la imagen se encogía a una esquina mientras cargaba.*
+- *Windows, a pantalla completa: la barra de tareas quedaba encima y el juego abría primero en una ventana chica.*
+- *Escape en el aviso de versión nueva contaba como "no".*
+- *Salir de la pantalla de jugadores te llevaba a la primera página del menú.*
+- *En un monitor chico, el juego reemplazaba la resolución que habías elegido.*
+- *En una pantalla ancha, la fecha se encimaba con el título.*
+
 ## 0.2.4
 
 The cheats from Arsenal 1, buttons that tell you what they cost, a fix for the full screen of the original on Windows 11, and everything you reported. Thank you!
@@ -51,6 +119,8 @@ The cheats from Arsenal 1, buttons that tell you what they cost, a fix for the f
 - A damaged CD image left hundreds of MB behind, and reinstalling did not bring back the editor's pictures.
 
 ---
+
+## Español
 
 *Los trucos del Arsenal 1, botones que te dicen lo que cuestan, un arreglo para la pantalla completa del original en Windows 11 y todo lo que reportaron. ¡Gracias!*
 
@@ -109,6 +179,8 @@ Test version, to play and to find what does not behave like the original. You ne
 - Your music, from the folder where you already keep it (Options → Music).
 - The game tells you when there is a new version and updates itself if you say yes. It sends none of your data.
 - When you uninstall, your copy, saved games and profiles stay on the Desktop; reinstalling from that folder brings them back.
+
+## Español
 
 *Versión de prueba, para jugar y encontrar lo que no se comporta como el original. Necesitas tu `arsenal2.adf` (V2.0D, V2.0H o V2.0J).*
 
